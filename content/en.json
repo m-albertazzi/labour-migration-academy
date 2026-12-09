@@ -1,242 +1,528 @@
 {
-  "meta": {
-    "lang": "en",
-    "locale": "en-GB",
-    "title": "Labour Migration Academy 2027 · Course Hub",
-    "description": "Course Hub of the ITCILO Labour Migration Academy: programme, live sessions, electives, the LABMIG group work, cohort profile and your progress, in English and French.",
-    "logo": "assets/ITCILO_logo_white_EN.png",
-    "logoAlt": "International Training Centre of the ILO"
+ "meta": {
+  "lang": "en",
+  "locale": "en-GB",
+  "title": "Labour Migration Academy 2027 · Course Hub",
+  "description": "Course Hub of the ITCILO Labour Migration Academy: programme, live sessions, electives, the LABMIG group work, cohort profile and your progress, in English and French.",
+  "logo": "assets/ITCILO_logo_white_EN.png",
+  "logoAlt": "International Training Centre of the ILO"
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "langLabel": "Language",
+  "langSwitch": "Lire en français",
+  "nav": {
+   "home": "Home",
+   "programme": "Programme",
+   "electives": "Electives",
+   "labmig": "LABMIG",
+   "cohort": "Cohort",
+   "my": "My Academy",
+   "feedback": "Feedback"
   },
-  "ui": {
-    "skip": "Skip to content",
-    "langLabel": "Language",
-    "langSwitch": "Lire en français",
-    "nav": {"home": "Home", "programme": "Programme", "electives": "Electives", "labmig": "LABMIG", "cohort": "Cohort", "my": "My Academy", "feedback": "Feedback"},
-    "turinTime": "Turin time",
-    "yourTime": "Your time",
-    "tbc": "to be confirmed",
-    "dateTbc": "Date to be confirmed",
-    "addCal": "Add to calendar",
-    "addAll": "Add all live sessions to my calendar",
-    "join": "Join on Zoom",
-    "copyLink": "Copy link",
-    "copied": "Copied",
-    "print": "Print the programme",
-    "install": "Install on this device",
-    "offline": "Available offline once opened",
-    "placeholderNote": "Highlighted items are still to be confirmed",
-    "week": "Week",
-    "online": "Online",
-    "turin": "Turin",
-    "close": "Close",
-    "points": "points",
-    "of": "of"
+  "turinTime": "Turin time",
+  "yourTime": "Your time",
+  "tbc": "to be confirmed",
+  "dateTbc": "Date to be confirmed",
+  "addCal": "Add to calendar",
+  "addAll": "Add all live sessions to my calendar",
+  "join": "Join on Zoom",
+  "copyLink": "Copy link",
+  "copied": "Copied",
+  "print": "Print the programme",
+  "install": "Install on this device",
+  "offline": "Available offline once opened",
+  "placeholderNote": "Highlighted items are still to be confirmed",
+  "week": "Week",
+  "online": "Online",
+  "turin": "Turin",
+  "close": "Close",
+  "points": "points",
+  "of": "of"
+ },
+ "home": {
+  "kicker": "ITCILO · Labour Migration Academy · [2027 edition dates]",
+  "title": "Where labour migration governance meets",
+  "titleEm": "the people who make it work",
+  "lead": "Five weeks. Three online, one in Turin, one to bring it home. Practitioners from governments, workers' and employers' organizations, civil society and international organizations, building fair and effective labour migration policy together.",
+  "cta1": "See the programme",
+  "cta2": "Prepare for LABMIG",
+  "draft": "Draft for the 2027 edition. Highlighted items are still to be confirmed: dates, sessions, resource persons, electives, Zoom and eCampus links, and the cohort profile.",
+  "factsTitle": "The Academy at a glance",
+  "facts": [
+   {
+    "v": "5",
+    "l": "weeks"
+   },
+   {
+    "v": "2",
+    "l": "languages: English and French"
+   },
+   {
+    "v": "4",
+    "l": "electives of your choice"
+   },
+   {
+    "v": "200",
+    "l": "points to earn"
+   }
+  ],
+  "phasesTitle": "Three crossings",
+  "phases": {
+   "online1": {
+    "t": "Online foundations",
+    "w": "Weeks 1 to 3",
+    "d": "Live webinars, short recorded knowledge pills, a weekly forum and quiz, and your online electives."
+   },
+   "turin": {
+    "t": "Turin",
+    "w": "Week 4",
+    "d": "The residential week on the ITCILO campus: plenary sessions, face-to-face electives, a study visit, a knowledge fair and the LABMIG policy game."
+   },
+   "online2": {
+    "t": "Bringing it home",
+    "w": "Week 5",
+    "d": "Looking ahead, a final quiz, the wall of commitment and your final essay."
+   }
   },
-  "home": {
-    "kicker": "ITCILO · Labour Migration Academy · [2027 edition dates]",
-    "title": "Where labour migration governance meets",
-    "titleEm": "the people who make it work",
-    "lead": "Five weeks. Three online, one in Turin, one to bring it home. Practitioners from governments, workers' and employers' organizations, civil society and international organizations, building fair and effective labour migration policy together.",
-    "cta1": "See the programme",
-    "cta2": "Prepare for LABMIG",
-    "draft": "Draft for the 2027 edition. Highlighted items are still to be confirmed: dates, sessions, resource persons, electives, Zoom and eCampus links, and the cohort profile.",
-    "factsTitle": "The Academy at a glance",
-    "facts": [
-      {"v": "5", "l": "weeks"},
-      {"v": "2", "l": "languages: English and French"},
-      {"v": "4", "l": "electives of your choice"},
-      {"v": "200", "l": "points to earn"}
-    ],
-    "phasesTitle": "Three crossings",
-    "phases": {
-      "online1": {"t": "Online foundations", "w": "Weeks 1 to 3", "d": "Live webinars, short recorded knowledge pills, a weekly forum and quiz, and your online electives."},
-      "turin": {"t": "Turin", "w": "Week 4", "d": "The residential week on the ITCILO campus: plenary sessions, face-to-face electives, a study visit, a knowledge fair and the LABMIG policy game."},
-      "online2": {"t": "Bringing it home", "w": "Week 5", "d": "Looking ahead, a final quiz, the wall of commitment and your final essay."}
-    },
-    "illustration": "Illustration of a busy city crossing where workers of every background meet: a delivery rider, a firefighter, care workers and commuters"
+  "illustration": "Illustration of a busy city crossing where workers of every background meet: a delivery rider, a firefighter, care workers and commuters"
+ },
+ "board": {
+  "title": "Departures",
+  "sub": "What is next at the Academy",
+  "now": "Now",
+  "next": "Next",
+  "boarding": "Live now",
+  "in": "in",
+  "days": "d",
+  "hours": "h",
+  "minutes": "min",
+  "tba": "TBA",
+  "col": {
+   "time": "Time",
+   "item": "Session",
+   "where": "Where",
+   "status": "Status"
   },
-  "board": {
-    "title": "Departures",
-    "sub": "What is next at the Academy",
-    "now": "Now",
-    "next": "Next",
-    "boarding": "Live now",
-    "in": "in",
-    "days": "d",
-    "hours": "h",
-    "minutes": "min",
-    "tba": "TBA",
-    "col": {"time": "Time", "item": "Session", "where": "Where", "status": "Status"},
-    "status": {"sched": "Scheduled", "live": "Live", "done": "Done", "tba": "Dates to come"},
-    "emptyNote": "The 2027 calendar will appear here once dates are confirmed. Times will show in your own time zone.",
-    "reduced": "Animation is off because your device asks for reduced motion."
+  "status": {
+   "sched": "Scheduled",
+   "live": "Live",
+   "done": "Done",
+   "tba": "Dates to come"
   },
-  "programme": {
-    "kicker": "Five weeks",
-    "title": "The programme",
-    "lead": "Live sessions are in Turin time; your own time zone is shown below each one. Each week opens on Monday with new materials on the eCampus.",
-    "filters": {"all": "Everything", "live": "Live sessions", "selfpaced": "Self-paced", "turin": "Turin week"},
-    "types": {
-      "webinar": "Webinar", "pill": "Knowledge pill", "forumquiz": "Forum and quiz", "plenary": "Plenary session",
-      "labmig": "LABMIG group work", "f2f": "Face-to-face elective", "visit": "Study visit", "fair": "Knowledge fair",
-      "vote": "LABMIG final", "essay": "Final essay"
-    },
-    "selfpaced": "Self-paced, any time during the week",
-    "days": {"mon": "Monday", "tue": "Tuesday", "wed": "Wednesday", "thu": "Thursday", "fri": "Friday"},
-    "turinGrid": "The Turin week at a glance",
-    "slotNote": "Face-to-face electives run in parallel: you attend the two you choose in the Electives section."
+  "emptyNote": "The 2027 calendar will appear here once dates are confirmed. Times will show in your own time zone.",
+  "reduced": "Animation is off because your device asks for reduced motion."
+ },
+ "programme": {
+  "kicker": "Five weeks",
+  "title": "The programme",
+  "lead": "Live sessions are in Turin time; your own time zone is shown below each one. Each week opens on Monday with new materials on the eCampus.",
+  "filters": {
+   "all": "Everything",
+   "live": "Live sessions",
+   "selfpaced": "Self-paced",
+   "turin": "Turin week"
   },
-  "items": {
-    "w1a": {"t": "[Webinar 1 title]", "d": "[Short description to be confirmed]"},
-    "w1b": {"t": "[Webinar 2 title]", "d": "[Short description to be confirmed]"},
-    "p1a": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "p1b": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "fq1": {"t": "Week 1 forum and quiz", "d": "Share your experience in the forum and take the weekly quiz."},
-    "w2a": {"t": "[Webinar 3 title]", "d": "[Short description to be confirmed]"},
-    "w2b": {"t": "[Webinar 4 title]", "d": "[Short description to be confirmed]"},
-    "p2a": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "p2b": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "fq2": {"t": "Week 2 forum and quiz", "d": "Share your experience in the forum and take the weekly quiz."},
-    "w3a": {"t": "[Webinar 5 title]", "d": "[Short description to be confirmed]"},
-    "w3b": {"t": "[Webinar 6 title]", "d": "[Short description to be confirmed]"},
-    "p3a": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "p3b": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "fq3": {"t": "Week 3 forum and quiz", "d": "Share your experience in the forum and take the weekly quiz."},
-    "t1a": {"t": "Opening of the residential week", "d": "[Welcome, introductions and the launch of the LABMIG group work]"},
-    "t1b": {"t": "[Plenary session title]", "d": "[Short description to be confirmed]"},
-    "t1c": {"t": "[Plenary session title]", "d": "[Short description to be confirmed]"},
-    "t2a": {"t": "LABMIG: Republika's labour migration policy", "d": "Stakeholder groups prepare their positions."},
-    "t2b": {"t": "Face-to-face elective, first choice", "d": "Parallel sessions: see the Electives section."},
-    "t2c": {"t": "[Plenary session title]", "d": "[Short description to be confirmed]"},
-    "t3a": {"t": "LABMIG: Republika's labour migration policy", "d": "Consultations between stakeholder groups."},
-    "t3b": {"t": "Face-to-face elective, second choice", "d": "Parallel sessions: see the Electives section."},
-    "t3c": {"t": "Study visit", "d": "[Destination and departure time to be confirmed]"},
-    "t4a": {"t": "LABMIG: Republika's labour migration policy", "d": "The Economic and Social Council hearings."},
-    "t4b": {"t": "Knowledge fair", "d": "[Local initiatives for the socio-economic integration of migrant workers and refugees, to be confirmed]"},
-    "t4c": {"t": "[Plenary session title]", "d": "[Short description to be confirmed]"},
-    "t5a": {"t": "LABMIG: final preparations", "d": "Groups finalize their contributions to the policy."},
-    "t5b": {"t": "LABMIG final and official closing", "d": "Presentation of the policy, the vote on its adoption, and the closing ceremony."},
-    "p5a": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "p5b": {"t": "[Knowledge pill title]", "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"},
-    "fq5": {"t": "Final quiz and the wall of commitment", "d": "One last quiz, and one public commitment you will take home."},
-    "ess": {"t": "Final essay", "d": "[Instructions, length and deadline to be confirmed]"}
+  "types": {
+   "webinar": "Webinar",
+   "pill": "Knowledge pill",
+   "forumquiz": "Forum and quiz",
+   "plenary": "Plenary session",
+   "labmig": "LABMIG group work",
+   "f2f": "Face-to-face elective",
+   "visit": "Study visit",
+   "fair": "Knowledge fair",
+   "vote": "LABMIG final",
+   "essay": "Final essay"
   },
-  "electives": {
-    "kicker": "Choose your path",
-    "title": "Electives",
-    "lead": "Choose two online electives and two face-to-face electives in Turin. Your choices stay on this device; register them on the eCampus as well.",
-    "online": "Online electives",
-    "f2f": "Face-to-face electives in Turin",
-    "slot": "Slot",
-    "slotA": "Tuesday late morning",
-    "slotB": "Wednesday late morning",
-    "pick": "Choose",
-    "picked": "Chosen",
-    "remove": "Remove",
-    "tracks": "Ready-made tracks",
-    "tracksLead": "Not sure where to start? A track groups electives around one theme. Picking a track pre-selects two of its online electives.",
-    "useTrack": "Use this track",
-    "myPath": "My path",
-    "pathEmpty": "Nothing chosen yet.",
-    "rules": "Two online and two face-to-face electives, one face-to-face elective per slot.",
-    "full": "You already have two. Remove one to choose another.",
-    "slotTaken": "You already chose an elective in this slot.",
-    "exportCal": "Add my Turin electives to my calendar",
-    "complete": "Your path is complete.",
-    "count": "{n} of {max}",
-    "on1": {"t": "[Online elective 1]", "d": "[Description to be confirmed]"},
-    "on2": {"t": "[Online elective 2]", "d": "[Description to be confirmed]"},
-    "on3": {"t": "[Online elective 3]", "d": "[Description to be confirmed]"},
-    "on4": {"t": "[Online elective 4]", "d": "[Description to be confirmed]"},
-    "on5": {"t": "[Online elective 5]", "d": "[Description to be confirmed]"},
-    "on6": {"t": "[Online elective 6]", "d": "[Description to be confirmed]"},
-    "on7": {"t": "[Online elective 7]", "d": "[Description to be confirmed]"},
-    "on8": {"t": "[Online elective 8]", "d": "[Description to be confirmed]"},
-    "f2f1": {"t": "[Face-to-face elective 1]", "d": "[Description to be confirmed]"},
-    "f2f2": {"t": "[Face-to-face elective 2]", "d": "[Description to be confirmed]"},
-    "f2f3": {"t": "[Face-to-face elective 3]", "d": "[Description to be confirmed]"},
-    "f2f4": {"t": "[Face-to-face elective 4]", "d": "[Description to be confirmed]"},
-    "f2f5": {"t": "[Face-to-face elective 5]", "d": "[Description to be confirmed]"},
-    "f2f6": {"t": "[Face-to-face elective 6]", "d": "[Description to be confirmed]"},
-    "trA": {"t": "[Track A name]", "d": "[Theme to be confirmed]"},
-    "trB": {"t": "[Track B name]", "d": "[Theme to be confirmed]"},
-    "trC": {"t": "[Track C name]", "d": "[Theme to be confirmed]"}
+  "selfpaced": "Self-paced, any time during the week",
+  "days": {
+   "mon": "Monday",
+   "tue": "Tuesday",
+   "wed": "Wednesday",
+   "thu": "Thursday",
+   "fri": "Friday"
   },
-  "labmig": {
-    "kicker": "Group work · 40 points",
-    "title": "LABMIG: Adopting a fair and effective labour migration policy",
-    "lead": "The Academy's role-play game. Republika must adopt a new labour migration policy, and every stakeholder has a seat at the table. Your group takes one of those seats for the whole Turin week.",
-    "motto": ["Learn", "Play", "Act"],
-    "countryTitle": "The country: Republika",
-    "country": "Around 60 million people, a diverse and well-developed economy, and a complex migration picture: brain drain of skilled professionals in science, technology, engineering and medicine; workers arriving from neighbouring countries; undocumented migrants after visa overstays; regional disparities; and, since the last change of government, episodes of xenophobia.",
-    "contextTitle": "Two neighbours",
-    "context": [
-      {"t": "Demokratia", "d": "Republika's most important country of origin of migrant workers, with a long-established labour migration corridor."},
-      {"t": "The Kingdom of Lavender", "d": "A neighbouring country affected by armed conflict. People displaced from Lavender arrive within a wider mixed flow, including many women, children and unaccompanied minors."}
-    ],
-    "seatsTitle": "Seven seats at the table",
-    "seats": [
-      {"t": "Government of Republika", "d": "Drafts the policy and must take it to Parliament."},
-      {"t": "Demokratia", "d": "Protects its nationals abroad and the link between migration and development."},
-      {"t": "Employers' organizations", "d": "Bring labour market needs and skills requirements."},
-      {"t": "Trade unions", "d": "Defend workers' rights and fair conditions, for nationals and migrants alike."},
-      {"t": "Local authorities", "d": "Live with the policy on the ground and want a bottom-up approach."},
-      {"t": "Civil society", "d": "Speaks for migrants' rights, integration and non-discrimination."},
-      {"t": "Economic and Social Council", "d": "The tripartite body that reviews the draft and gives one consolidated opinion before the vote."}
-    ],
-    "weekTitle": "How the week runs",
-    "week": [
-      {"d": "Tuesday", "t": "Positions", "x": "Each group studies its brief and agrees its priorities."},
-      {"d": "Wednesday", "t": "Consultations", "x": "Groups meet, negotiate and look for allies."},
-      {"d": "Thursday", "t": "Hearings", "x": "The Economic and Social Council hears each constituency."},
-      {"d": "Friday", "t": "The vote", "x": "The policy is presented and put to the vote."}
-    ],
-    "simTitle": "Before Turin: LABMIG Prep",
-    "simLead": "A 20 minute simulation, in English or French. Take one of three seats (Government, trade unions or employers) and face three decisions Republika's policy must settle. The Economic and Social Council gives its opinion on your choices.",
-    "simCta": "Play LABMIG Prep",
-    "simNote": "Fictional and unscored. Nothing you choose is recorded or sent anywhere.",
-    "briefsNote": "[Group briefs and role cards are distributed on the eCampus: link to be added]"
+  "turinGrid": "The Turin week at a glance",
+  "slotNote": "Face-to-face electives run in parallel: you attend the two you choose in the Electives section."
+ },
+ "items": {
+  "w1a": {
+   "t": "[Webinar 1 title]",
+   "d": "[Short description to be confirmed]"
   },
-  "cohort": {
-    "kicker": "[2027] cohort",
-    "title": "The Academy crossing",
-    "lead": "Where participants come from, in aggregate. Every line ends in Turin.",
-    "empty": "The cohort map will appear once the participant list is available.",
-    "emptyPh": "[participant list pending]",
-    "kpi": {"participants": "participants", "countries": "countries", "regions": "ILO regions", "women": "women"},
-    "regions": {"Africa": "Africa", "Americas": "Americas", "Arab States": "Arab States", "Asia and the Pacific": "Asia and the Pacific", "Europe and Central Asia": "Europe and Central Asia"},
-    "byCountry": "By country",
-    "byRegion": "By ILO region",
-    "byType": "By type of institution",
-    "gender": "Women and men",
-    "women": "Women",
-    "men": "Men",
-    "types": {"gov": "Government", "emp": "Employers' organizations", "wrk": "Workers' organizations", "cso": "Civil society", "io": "International organizations"},
-    "privacy": "Aggregate figures only. Names, positions and contact details are never published, and no figure combines country, gender and institution for an individual."
+  "w1b": {
+   "t": "[Webinar 2 title]",
+   "d": "[Short description to be confirmed]"
   },
-  "my": {
-    "kicker": "Private to this device",
-    "title": "My Academy",
-    "lead": "Track your progress towards the 200 points. Tick what you have completed: this page remembers it on this device only and sends nothing anywhere.",
-    "items": {"quiz": "Weekly quiz", "f2f": "Face-to-face elective", "online": "Online elective", "group": "LABMIG group work", "essay": "Final essay"},
-    "earned": "points ticked so far",
-    "note": "Your official results are on the eCampus. [Certificate threshold to be confirmed]",
-    "reset": "Clear my ticks",
-    "resetConfirm": "Clear all ticks on this device?",
-    "assessmentTitle": "How the 200 points add up",
-    "col": {"activity": "Activity", "pts": "Points", "n": "Number", "total": "Total"}
+  "p1a": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
   },
-  "feedback": {
-    "kicker": "Course Hub pilot",
-    "title": "Tell us what works",
-    "lead": "This Course Hub is a pilot. Five short questions, about two minutes, anonymous.",
-    "cta": "Open the feedback form",
-    "ph": "[eCampus feedback form link]"
+  "p1b": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
   },
-  "footer": {
-    "pilot": "The Course Hub is a new tool, currently being tested as a pilot. Your feedback helps us improve it.",
-    "org": "International Training Centre of the ILO, Turin",
-    "contact": "[Course contact email]",
-    "privacy": "This site sets no cookies and collects no personal data. Your language, elective choices and progress ticks are stored only in your own browser."
+  "fq1": {
+   "t": "Week 1 forum and quiz",
+   "d": "Share your experience in the forum and take the weekly quiz."
+  },
+  "w2a": {
+   "t": "[Webinar 3 title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "w2b": {
+   "t": "[Webinar 4 title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "p2a": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "p2b": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "fq2": {
+   "t": "Week 2 forum and quiz",
+   "d": "Share your experience in the forum and take the weekly quiz."
+  },
+  "w3a": {
+   "t": "[Webinar 5 title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "w3b": {
+   "t": "[Webinar 6 title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "p3a": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "p3b": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "fq3": {
+   "t": "Week 3 forum and quiz",
+   "d": "Share your experience in the forum and take the weekly quiz."
+  },
+  "t1a": {
+   "t": "Opening of the residential week",
+   "d": "[Welcome, introductions and the launch of the LABMIG group work]"
+  },
+  "t1b": {
+   "t": "[Plenary session title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "t1c": {
+   "t": "[Plenary session title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "t2a": {
+   "t": "LABMIG: Republika's labour migration policy",
+   "d": "Stakeholder groups prepare their positions."
+  },
+  "t2b": {
+   "t": "Face-to-face elective, first choice",
+   "d": "Parallel sessions: see the Electives section."
+  },
+  "t2c": {
+   "t": "[Plenary session title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "t3a": {
+   "t": "LABMIG: Republika's labour migration policy",
+   "d": "Consultations between stakeholder groups."
+  },
+  "t3b": {
+   "t": "Face-to-face elective, second choice",
+   "d": "Parallel sessions: see the Electives section."
+  },
+  "t3c": {
+   "t": "Study visit",
+   "d": "[Destination and departure time to be confirmed]"
+  },
+  "t4a": {
+   "t": "LABMIG: Republika's labour migration policy",
+   "d": "The Economic and Social Council hearings."
+  },
+  "t4b": {
+   "t": "Knowledge fair",
+   "d": "[Local initiatives for the socio-economic integration of migrant workers and refugees, to be confirmed]"
+  },
+  "t4c": {
+   "t": "[Plenary session title]",
+   "d": "[Short description to be confirmed]"
+  },
+  "t5a": {
+   "t": "LABMIG: final preparations",
+   "d": "Groups finalize their contributions to the policy."
+  },
+  "t5b": {
+   "t": "LABMIG final and official closing",
+   "d": "Presentation of the policy, the vote on its adoption, and the closing ceremony."
+  },
+  "p5a": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "p5b": {
+   "t": "[Knowledge pill title]",
+   "d": "A short recorded interview, up to 15 minutes. [Topic to be confirmed]"
+  },
+  "fq5": {
+   "t": "Final quiz and the wall of commitment",
+   "d": "One last quiz, and one public commitment you will take home."
+  },
+  "ess": {
+   "t": "Final essay",
+   "d": "[Instructions, length and deadline to be confirmed]"
   }
+ },
+ "electives": {
+  "kicker": "Choose your path",
+  "title": "Electives",
+  "lead": "Choose two online electives and two face-to-face electives in Turin. Your choices stay on this device; register them on the eCampus as well.",
+  "online": "Online electives",
+  "f2f": "Face-to-face electives in Turin",
+  "slot": "Slot",
+  "slotA": "Tuesday late morning",
+  "slotB": "Wednesday late morning",
+  "pick": "Choose",
+  "picked": "Chosen",
+  "remove": "Remove",
+  "tracks": "Ready-made tracks",
+  "tracksLead": "Not sure where to start? A track groups electives around one theme. Picking a track pre-selects two of its online electives.",
+  "useTrack": "Use this track",
+  "myPath": "My path",
+  "pathEmpty": "Nothing chosen yet.",
+  "rules": "Two online and two face-to-face electives, one face-to-face elective per slot.",
+  "full": "You already have two. Remove one to choose another.",
+  "slotTaken": "You already chose an elective in this slot.",
+  "exportCal": "Add my Turin electives to my calendar",
+  "complete": "Your path is complete.",
+  "count": "{n} of {max}",
+  "on1": {
+   "t": "[Online elective 1]",
+   "d": "[Description to be confirmed]"
+  },
+  "on2": {
+   "t": "[Online elective 2]",
+   "d": "[Description to be confirmed]"
+  },
+  "on3": {
+   "t": "[Online elective 3]",
+   "d": "[Description to be confirmed]"
+  },
+  "on4": {
+   "t": "[Online elective 4]",
+   "d": "[Description to be confirmed]"
+  },
+  "on5": {
+   "t": "[Online elective 5]",
+   "d": "[Description to be confirmed]"
+  },
+  "on6": {
+   "t": "[Online elective 6]",
+   "d": "[Description to be confirmed]"
+  },
+  "on7": {
+   "t": "[Online elective 7]",
+   "d": "[Description to be confirmed]"
+  },
+  "on8": {
+   "t": "[Online elective 8]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f1": {
+   "t": "[Face-to-face elective 1]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f2": {
+   "t": "[Face-to-face elective 2]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f3": {
+   "t": "[Face-to-face elective 3]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f4": {
+   "t": "[Face-to-face elective 4]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f5": {
+   "t": "[Face-to-face elective 5]",
+   "d": "[Description to be confirmed]"
+  },
+  "f2f6": {
+   "t": "[Face-to-face elective 6]",
+   "d": "[Description to be confirmed]"
+  },
+  "trA": {
+   "t": "[Track A name]",
+   "d": "[Theme to be confirmed]"
+  },
+  "trB": {
+   "t": "[Track B name]",
+   "d": "[Theme to be confirmed]"
+  },
+  "trC": {
+   "t": "[Track C name]",
+   "d": "[Theme to be confirmed]"
+  }
+ },
+ "labmig": {
+  "kicker": "Group work · 40 points",
+  "title": "LABMIG: Adopting a fair and effective labour migration policy",
+  "lead": "The Academy's role-play game. Republika must adopt a new labour migration policy, and every stakeholder has a seat at the table. Your group takes one of those seats for the whole Turin week.",
+  "motto": [
+   "Learn",
+   "Play",
+   "Act"
+  ],
+  "countryTitle": "The country: Republika",
+  "country": "Around 60 million people, a diverse and well-developed economy, and a complex migration picture: brain drain of skilled professionals in science, technology, engineering and medicine; workers arriving from neighbouring countries; undocumented migrants after visa overstays; regional disparities; and, since the last change of government, episodes of xenophobia.",
+  "contextTitle": "Two neighbours",
+  "context": [
+   {
+    "t": "Demokratia",
+    "d": "Republika's most important country of origin of migrant workers, with a long-established labour migration corridor."
+   },
+   {
+    "t": "The Kingdom of Lavender",
+    "d": "A neighbouring country affected by armed conflict. People displaced from Lavender arrive within a wider mixed flow, including many women, children and unaccompanied minors."
+   }
+  ],
+  "seatsTitle": "Seven seats at the table",
+  "seats": [
+   {
+    "t": "Government of Republika",
+    "d": "Drafts the policy and must take it to Parliament."
+   },
+   {
+    "t": "Demokratia",
+    "d": "Protects its nationals abroad and the link between migration and development."
+   },
+   {
+    "t": "Employers' organizations",
+    "d": "Bring labour market needs and skills requirements."
+   },
+   {
+    "t": "Trade unions",
+    "d": "Defend workers' rights and fair conditions, for nationals and migrants alike."
+   },
+   {
+    "t": "Local authorities",
+    "d": "Live with the policy on the ground and want a bottom-up approach."
+   },
+   {
+    "t": "Civil society",
+    "d": "Speaks for migrants' rights, integration and non-discrimination."
+   },
+   {
+    "t": "Economic and Social Council",
+    "d": "The tripartite body that reviews the draft and gives one consolidated opinion before the vote."
+   }
+  ],
+  "weekTitle": "How the week runs",
+  "week": [
+   {
+    "d": "Tuesday",
+    "t": "Positions",
+    "x": "Each group studies its brief and agrees its priorities."
+   },
+   {
+    "d": "Wednesday",
+    "t": "Consultations",
+    "x": "Groups meet, negotiate and look for allies."
+   },
+   {
+    "d": "Thursday",
+    "t": "Hearings",
+    "x": "The Economic and Social Council hears each constituency."
+   },
+   {
+    "d": "Friday",
+    "t": "The vote",
+    "x": "The policy is presented and put to the vote."
+   }
+  ],
+  "simTitle": "Before Turin: LABMIG Prep",
+  "simLead": "A 20 minute simulation, in English or French. Take one of three seats (Government, trade unions or employers) and face three decisions Republika's policy must settle. The Economic and Social Council gives its opinion on your choices.",
+  "simCta": "Play LABMIG Prep",
+  "simNote": "Fictional and unscored. Nothing you choose is recorded or sent anywhere.",
+  "briefsNote": "[Group briefs and role cards are distributed on the eCampus: link to be added]",
+  "simDisclaim": "This is a learning tool set in a fictional scenario. Its ratings reflect the course team’s reading of ILO standards and guidance; they are not official ILO positions."
+ },
+ "cohort": {
+  "kicker": "[2027] cohort",
+  "title": "The Academy crossing",
+  "lead": "Where participants come from, in aggregate. Every line ends in Turin.",
+  "empty": "The cohort map will appear once the participant list is available.",
+  "emptyPh": "[participant list pending]",
+  "kpi": {
+   "participants": "participants",
+   "countries": "countries",
+   "regions": "ILO regions",
+   "women": "women"
+  },
+  "regions": {
+   "Africa": "Africa",
+   "Americas": "Americas",
+   "Arab States": "Arab States",
+   "Asia and the Pacific": "Asia and the Pacific",
+   "Europe and Central Asia": "Europe and Central Asia"
+  },
+  "byCountry": "By country",
+  "byRegion": "By ILO region",
+  "byType": "By type of institution",
+  "gender": "Women and men",
+  "women": "Women",
+  "men": "Men",
+  "types": {
+   "gov": "Government",
+   "emp": "Employers' organizations",
+   "wrk": "Workers' organizations",
+   "cso": "Civil society",
+   "io": "International organizations"
+  },
+  "privacy": "Aggregate figures only. Names, positions and contact details are never published, and no figure combines country, gender and institution for an individual."
+ },
+ "my": {
+  "kicker": "Private to this device",
+  "title": "My Academy",
+  "lead": "Track your progress towards the 200 points. Tick what you have completed: this page remembers it on this device only and sends nothing anywhere.",
+  "items": {
+   "quiz": "Weekly quiz",
+   "f2f": "Face-to-face elective",
+   "online": "Online elective",
+   "group": "LABMIG group work",
+   "essay": "Final essay"
+  },
+  "earned": "points ticked so far",
+  "note": "Your official results are on the eCampus. [Certificate threshold to be confirmed]",
+  "reset": "Clear my ticks",
+  "resetConfirm": "Clear all ticks on this device?",
+  "assessmentTitle": "How the 200 points add up",
+  "col": {
+   "activity": "Activity",
+   "pts": "Points",
+   "n": "Number",
+   "total": "Total"
+  }
+ },
+ "feedback": {
+  "kicker": "Course Hub pilot",
+  "title": "Tell us what works",
+  "lead": "This Course Hub is a pilot. Five short questions, about two minutes, anonymous.",
+  "cta": "Open the feedback form",
+  "ph": "[eCampus feedback form link]"
+ },
+ "footer": {
+  "pilot": "The Course Hub is a new tool, currently being tested as a pilot. Your feedback helps us improve it.",
+  "org": "International Training Centre of the ILO, Turin",
+  "contact": "[Course contact email]",
+  "privacy": "This site sets no cookies and collects no personal data. Your language, elective choices and progress ticks are stored only in your own browser."
+ }
 }

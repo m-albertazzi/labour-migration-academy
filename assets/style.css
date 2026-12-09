@@ -329,3 +329,5 @@ ol.ppath{padding-left:20px}ol.ppath li{margin:6px 0}
 ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-left:20px;margin:6px 0}ul.dash li::before{content:'';position:absolute;left:2px;top:.75em;width:10px;height:3px;background:var(--ochre);border-radius:2px}
 .toast{font-size:13.5px;color:#2F5A3A;font-weight:700}
 @media (max-width:640px){.mrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}.seat-pick{grid-template-columns:1fr}}
+
+.disclaim{border-left:4px solid var(--teal);background:#fff;padding:12px 16px;border-radius:8px;font-size:15px;margin:0 0 16px;color:var(--ink)}

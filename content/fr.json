@@ -1,242 +1,528 @@
 {
-  "meta": {
-    "lang": "fr",
-    "locale": "fr-FR",
-    "title": "Académie sur les migrations de main-d'œuvre 2027 · Espace du cours",
-    "description": "Espace du cours de l'Académie sur les migrations de main-d'œuvre du CIF-OIT : programme, sessions en direct, cours optionnels, travail de groupe LABMIG, profil de la promotion et suivi de votre progression, en français et en anglais.",
-    "logo": "assets/ITCILO_logo_white_FR.png",
-    "logoAlt": "Centre international de formation de l'OIT"
+ "meta": {
+  "lang": "fr",
+  "locale": "fr-FR",
+  "title": "Académie sur les migrations de main-d'œuvre 2027 · Espace du cours",
+  "description": "Espace du cours de l'Académie sur les migrations de main-d'œuvre du CIF-OIT : programme, sessions en direct, cours optionnels, travail de groupe LABMIG, profil de la promotion et suivi de votre progression, en français et en anglais.",
+  "logo": "assets/ITCILO_logo_white_FR.png",
+  "logoAlt": "Centre international de formation de l'OIT"
+ },
+ "ui": {
+  "skip": "Aller au contenu",
+  "langLabel": "Langue",
+  "langSwitch": "Read in English",
+  "nav": {
+   "home": "Accueil",
+   "programme": "Programme",
+   "electives": "Cours optionnels",
+   "labmig": "LABMIG",
+   "cohort": "Promotion",
+   "my": "Mon Académie",
+   "feedback": "Votre avis"
   },
-  "ui": {
-    "skip": "Aller au contenu",
-    "langLabel": "Langue",
-    "langSwitch": "Read in English",
-    "nav": {"home": "Accueil", "programme": "Programme", "electives": "Cours optionnels", "labmig": "LABMIG", "cohort": "Promotion", "my": "Mon Académie", "feedback": "Votre avis"},
-    "turinTime": "heure de Turin",
-    "yourTime": "Votre heure",
-    "tbc": "à confirmer",
-    "dateTbc": "Date à confirmer",
-    "addCal": "Ajouter à l'agenda",
-    "addAll": "Ajouter toutes les sessions en direct à mon agenda",
-    "join": "Rejoindre sur Zoom",
-    "copyLink": "Copier le lien",
-    "copied": "Copié",
-    "print": "Imprimer le programme",
-    "install": "Installer sur cet appareil",
-    "offline": "Disponible hors ligne une fois ouvert",
-    "placeholderNote": "Les éléments surlignés restent à confirmer",
-    "week": "Semaine",
-    "online": "En ligne",
-    "turin": "Turin",
-    "close": "Fermer",
-    "points": "points",
-    "of": "sur"
+  "turinTime": "heure de Turin",
+  "yourTime": "Votre heure",
+  "tbc": "à confirmer",
+  "dateTbc": "Date à confirmer",
+  "addCal": "Ajouter à l'agenda",
+  "addAll": "Ajouter toutes les sessions en direct à mon agenda",
+  "join": "Rejoindre sur Zoom",
+  "copyLink": "Copier le lien",
+  "copied": "Copié",
+  "print": "Imprimer le programme",
+  "install": "Installer sur cet appareil",
+  "offline": "Disponible hors ligne une fois ouvert",
+  "placeholderNote": "Les éléments surlignés restent à confirmer",
+  "week": "Semaine",
+  "online": "En ligne",
+  "turin": "Turin",
+  "close": "Fermer",
+  "points": "points",
+  "of": "sur"
+ },
+ "home": {
+  "kicker": "CIF-OIT · Académie sur les migrations de main-d'œuvre · [dates de l'édition 2027]",
+  "title": "Là où la gouvernance des migrations de main-d'œuvre rencontre",
+  "titleEm": "celles et ceux qui la font vivre",
+  "lead": "Cinq semaines. Trois en ligne, une à Turin, une pour passer à l'action. Des praticiennes et praticiens des gouvernements, des organisations de travailleurs et d'employeurs, de la société civile et des organisations internationales construisent ensemble des politiques de migration de main-d'œuvre équitables et efficaces.",
+  "cta1": "Voir le programme",
+  "cta2": "Se préparer à LABMIG",
+  "draft": "Version provisoire pour l'édition 2027. Les éléments surlignés restent à confirmer : dates, sessions, personnes ressources, cours optionnels, liens Zoom et eCampus, et profil de la promotion.",
+  "factsTitle": "L'Académie en bref",
+  "facts": [
+   {
+    "v": "5",
+    "l": "semaines"
+   },
+   {
+    "v": "2",
+    "l": "langues : français et anglais"
+   },
+   {
+    "v": "4",
+    "l": "cours optionnels au choix"
+   },
+   {
+    "v": "200",
+    "l": "points à obtenir"
+   }
+  ],
+  "phasesTitle": "Trois traversées",
+  "phases": {
+   "online1": {
+    "t": "Les fondamentaux en ligne",
+    "w": "Semaines 1 à 3",
+    "d": "Webinaires en direct, courtes capsules de connaissances enregistrées, un forum et un quiz chaque semaine, et vos cours optionnels en ligne."
+   },
+   "turin": {
+    "t": "Turin",
+    "w": "Semaine 4",
+    "d": "La semaine en présentiel sur le campus du CIF-OIT : séances plénières, cours optionnels en présentiel, visite d'étude, foire aux connaissances et jeu de politique publique LABMIG."
+   },
+   "online2": {
+    "t": "Passer à l'action",
+    "w": "Semaine 5",
+    "d": "Regards prospectifs, quiz final, mur des engagements et essai final."
+   }
   },
-  "home": {
-    "kicker": "CIF-OIT · Académie sur les migrations de main-d'œuvre · [dates de l'édition 2027]",
-    "title": "Là où la gouvernance des migrations de main-d'œuvre rencontre",
-    "titleEm": "celles et ceux qui la font vivre",
-    "lead": "Cinq semaines. Trois en ligne, une à Turin, une pour passer à l'action. Des praticiennes et praticiens des gouvernements, des organisations de travailleurs et d'employeurs, de la société civile et des organisations internationales construisent ensemble des politiques de migration de main-d'œuvre équitables et efficaces.",
-    "cta1": "Voir le programme",
-    "cta2": "Se préparer à LABMIG",
-    "draft": "Version provisoire pour l'édition 2027. Les éléments surlignés restent à confirmer : dates, sessions, personnes ressources, cours optionnels, liens Zoom et eCampus, et profil de la promotion.",
-    "factsTitle": "L'Académie en bref",
-    "facts": [
-      {"v": "5", "l": "semaines"},
-      {"v": "2", "l": "langues : français et anglais"},
-      {"v": "4", "l": "cours optionnels au choix"},
-      {"v": "200", "l": "points à obtenir"}
-    ],
-    "phasesTitle": "Trois traversées",
-    "phases": {
-      "online1": {"t": "Les fondamentaux en ligne", "w": "Semaines 1 à 3", "d": "Webinaires en direct, courtes capsules de connaissances enregistrées, un forum et un quiz chaque semaine, et vos cours optionnels en ligne."},
-      "turin": {"t": "Turin", "w": "Semaine 4", "d": "La semaine en présentiel sur le campus du CIF-OIT : séances plénières, cours optionnels en présentiel, visite d'étude, foire aux connaissances et jeu de politique publique LABMIG."},
-      "online2": {"t": "Passer à l'action", "w": "Semaine 5", "d": "Regards prospectifs, quiz final, mur des engagements et essai final."}
-    },
-    "illustration": "Illustration d'un carrefour animé où se croisent des travailleuses et travailleurs de tous horizons : un livreur, une pompière, des personnes aidantes et des usagers des transports"
+  "illustration": "Illustration d'un carrefour animé où se croisent des travailleuses et travailleurs de tous horizons : un livreur, une pompière, des personnes aidantes et des usagers des transports"
+ },
+ "board": {
+  "title": "Départs",
+  "sub": "Les prochaines étapes de l'Académie",
+  "now": "En cours",
+  "next": "Prochain",
+  "boarding": "En direct",
+  "in": "dans",
+  "days": "j",
+  "hours": "h",
+  "minutes": "min",
+  "tba": "À VENIR",
+  "col": {
+   "time": "Heure",
+   "item": "Session",
+   "where": "Lieu",
+   "status": "Statut"
   },
-  "board": {
-    "title": "Départs",
-    "sub": "Les prochaines étapes de l'Académie",
-    "now": "En cours",
-    "next": "Prochain",
-    "boarding": "En direct",
-    "in": "dans",
-    "days": "j",
-    "hours": "h",
-    "minutes": "min",
-    "tba": "À VENIR",
-    "col": {"time": "Heure", "item": "Session", "where": "Lieu", "status": "Statut"},
-    "status": {"sched": "Programmé", "live": "En direct", "done": "Terminé", "tba": "Dates à venir"},
-    "emptyNote": "Le calendrier 2027 s'affichera ici dès que les dates seront confirmées. Les horaires apparaîtront dans votre propre fuseau horaire.",
-    "reduced": "L'animation est désactivée, car votre appareil demande de réduire les mouvements."
+  "status": {
+   "sched": "Programmé",
+   "live": "En direct",
+   "done": "Terminé",
+   "tba": "Dates à venir"
   },
-  "programme": {
-    "kicker": "Cinq semaines",
-    "title": "Le programme",
-    "lead": "Les sessions en direct sont indiquées à l'heure de Turin ; votre propre fuseau horaire figure sous chacune d'elles. Chaque semaine s'ouvre le lundi avec de nouveaux contenus sur l'eCampus.",
-    "filters": {"all": "Tout", "live": "Sessions en direct", "selfpaced": "En autonomie", "turin": "Semaine à Turin"},
-    "types": {
-      "webinar": "Webinaire", "pill": "Capsule de connaissances", "forumquiz": "Forum et quiz", "plenary": "Séance plénière",
-      "labmig": "Travail de groupe LABMIG", "f2f": "Cours optionnel en présentiel", "visit": "Visite d'étude", "fair": "Foire aux connaissances",
-      "vote": "Finale LABMIG", "essay": "Essai final"
-    },
-    "selfpaced": "En autonomie, à tout moment de la semaine",
-    "days": {"mon": "Lundi", "tue": "Mardi", "wed": "Mercredi", "thu": "Jeudi", "fri": "Vendredi"},
-    "turinGrid": "La semaine à Turin en un coup d'œil",
-    "slotNote": "Les cours optionnels en présentiel se déroulent en parallèle : vous suivez les deux que vous aurez choisis dans la section Cours optionnels."
+  "emptyNote": "Le calendrier 2027 s'affichera ici dès que les dates seront confirmées. Les horaires apparaîtront dans votre propre fuseau horaire.",
+  "reduced": "L'animation est désactivée, car votre appareil demande de réduire les mouvements."
+ },
+ "programme": {
+  "kicker": "Cinq semaines",
+  "title": "Le programme",
+  "lead": "Les sessions en direct sont indiquées à l'heure de Turin ; votre propre fuseau horaire figure sous chacune d'elles. Chaque semaine s'ouvre le lundi avec de nouveaux contenus sur l'eCampus.",
+  "filters": {
+   "all": "Tout",
+   "live": "Sessions en direct",
+   "selfpaced": "En autonomie",
+   "turin": "Semaine à Turin"
   },
-  "items": {
-    "w1a": {"t": "[Titre du webinaire 1]", "d": "[Brève description à confirmer]"},
-    "w1b": {"t": "[Titre du webinaire 2]", "d": "[Brève description à confirmer]"},
-    "p1a": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "p1b": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "fq1": {"t": "Forum et quiz de la semaine 1", "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."},
-    "w2a": {"t": "[Titre du webinaire 3]", "d": "[Brève description à confirmer]"},
-    "w2b": {"t": "[Titre du webinaire 4]", "d": "[Brève description à confirmer]"},
-    "p2a": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "p2b": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "fq2": {"t": "Forum et quiz de la semaine 2", "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."},
-    "w3a": {"t": "[Titre du webinaire 5]", "d": "[Brève description à confirmer]"},
-    "w3b": {"t": "[Titre du webinaire 6]", "d": "[Brève description à confirmer]"},
-    "p3a": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "p3b": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "fq3": {"t": "Forum et quiz de la semaine 3", "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."},
-    "t1a": {"t": "Ouverture de la semaine en présentiel", "d": "[Accueil, présentations et lancement du travail de groupe LABMIG]"},
-    "t1b": {"t": "[Titre de la séance plénière]", "d": "[Brève description à confirmer]"},
-    "t1c": {"t": "[Titre de la séance plénière]", "d": "[Brève description à confirmer]"},
-    "t2a": {"t": "LABMIG : la politique de migration de main-d'œuvre de Republika", "d": "Les groupes de parties prenantes préparent leurs positions."},
-    "t2b": {"t": "Cours optionnel en présentiel, premier choix", "d": "Sessions parallèles : voir la section Cours optionnels."},
-    "t2c": {"t": "[Titre de la séance plénière]", "d": "[Brève description à confirmer]"},
-    "t3a": {"t": "LABMIG : la politique de migration de main-d'œuvre de Republika", "d": "Consultations entre les groupes de parties prenantes."},
-    "t3b": {"t": "Cours optionnel en présentiel, second choix", "d": "Sessions parallèles : voir la section Cours optionnels."},
-    "t3c": {"t": "Visite d'étude", "d": "[Destination et heure de départ à confirmer]"},
-    "t4a": {"t": "LABMIG : la politique de migration de main-d'œuvre de Republika", "d": "Auditions du Conseil économique et social."},
-    "t4b": {"t": "Foire aux connaissances", "d": "[Initiatives locales en faveur de l'intégration socio-économique des travailleurs migrants et des réfugiés, à confirmer]"},
-    "t4c": {"t": "[Titre de la séance plénière]", "d": "[Brève description à confirmer]"},
-    "t5a": {"t": "LABMIG : derniers préparatifs", "d": "Les groupes finalisent leurs contributions à la politique."},
-    "t5b": {"t": "Finale LABMIG et clôture officielle", "d": "Présentation de la politique, vote sur son adoption et cérémonie de clôture."},
-    "p5a": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "p5b": {"t": "[Titre de la capsule de connaissances]", "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"},
-    "fq5": {"t": "Quiz final et mur des engagements", "d": "Un dernier quiz, et un engagement public que vous emporterez avec vous."},
-    "ess": {"t": "Essai final", "d": "[Consignes, longueur et date limite à confirmer]"}
+  "types": {
+   "webinar": "Webinaire",
+   "pill": "Capsule de connaissances",
+   "forumquiz": "Forum et quiz",
+   "plenary": "Séance plénière",
+   "labmig": "Travail de groupe LABMIG",
+   "f2f": "Cours optionnel en présentiel",
+   "visit": "Visite d'étude",
+   "fair": "Foire aux connaissances",
+   "vote": "Finale LABMIG",
+   "essay": "Essai final"
   },
-  "electives": {
-    "kicker": "Choisissez votre parcours",
-    "title": "Cours optionnels",
-    "lead": "Choisissez deux cours optionnels en ligne et deux cours optionnels en présentiel à Turin. Vos choix restent sur cet appareil ; enregistrez-les également sur l'eCampus.",
-    "online": "Cours optionnels en ligne",
-    "f2f": "Cours optionnels en présentiel à Turin",
-    "slot": "Créneau",
-    "slotA": "Mardi, fin de matinée",
-    "slotB": "Mercredi, fin de matinée",
-    "pick": "Choisir",
-    "picked": "Choisi",
-    "remove": "Retirer",
-    "tracks": "Parcours thématiques",
-    "tracksLead": "Vous ne savez pas par où commencer ? Un parcours regroupe des cours optionnels autour d'un même thème. Choisir un parcours présélectionne deux de ses cours en ligne.",
-    "useTrack": "Choisir ce parcours",
-    "myPath": "Mon parcours",
-    "pathEmpty": "Aucun choix pour le moment.",
-    "rules": "Deux cours en ligne et deux cours en présentiel, un cours en présentiel par créneau.",
-    "full": "Vous en avez déjà choisi deux. Retirez-en un pour en choisir un autre.",
-    "slotTaken": "Vous avez déjà choisi un cours sur ce créneau.",
-    "exportCal": "Ajouter mes cours optionnels à Turin à mon agenda",
-    "complete": "Votre parcours est complet.",
-    "count": "{n} sur {max}",
-    "on1": {"t": "[Cours optionnel en ligne 1]", "d": "[Description à confirmer]"},
-    "on2": {"t": "[Cours optionnel en ligne 2]", "d": "[Description à confirmer]"},
-    "on3": {"t": "[Cours optionnel en ligne 3]", "d": "[Description à confirmer]"},
-    "on4": {"t": "[Cours optionnel en ligne 4]", "d": "[Description à confirmer]"},
-    "on5": {"t": "[Cours optionnel en ligne 5]", "d": "[Description à confirmer]"},
-    "on6": {"t": "[Cours optionnel en ligne 6]", "d": "[Description à confirmer]"},
-    "on7": {"t": "[Cours optionnel en ligne 7]", "d": "[Description à confirmer]"},
-    "on8": {"t": "[Cours optionnel en ligne 8]", "d": "[Description à confirmer]"},
-    "f2f1": {"t": "[Cours optionnel en présentiel 1]", "d": "[Description à confirmer]"},
-    "f2f2": {"t": "[Cours optionnel en présentiel 2]", "d": "[Description à confirmer]"},
-    "f2f3": {"t": "[Cours optionnel en présentiel 3]", "d": "[Description à confirmer]"},
-    "f2f4": {"t": "[Cours optionnel en présentiel 4]", "d": "[Description à confirmer]"},
-    "f2f5": {"t": "[Cours optionnel en présentiel 5]", "d": "[Description à confirmer]"},
-    "f2f6": {"t": "[Cours optionnel en présentiel 6]", "d": "[Description à confirmer]"},
-    "trA": {"t": "[Nom du parcours A]", "d": "[Thème à confirmer]"},
-    "trB": {"t": "[Nom du parcours B]", "d": "[Thème à confirmer]"},
-    "trC": {"t": "[Nom du parcours C]", "d": "[Thème à confirmer]"}
+  "selfpaced": "En autonomie, à tout moment de la semaine",
+  "days": {
+   "mon": "Lundi",
+   "tue": "Mardi",
+   "wed": "Mercredi",
+   "thu": "Jeudi",
+   "fri": "Vendredi"
   },
-  "labmig": {
-    "kicker": "Travail de groupe · 40 points",
-    "title": "LABMIG : adopter une politique de migration de main-d'œuvre équitable et efficace",
-    "lead": "Le jeu de rôle de l'Académie. Republika doit adopter une nouvelle politique de migration de main-d'œuvre, et chaque partie prenante a sa place à la table. Votre groupe occupe l'un de ces sièges pendant toute la semaine à Turin.",
-    "motto": ["Apprendre", "Jouer", "Agir"],
-    "countryTitle": "Le pays : Republika",
-    "country": "Environ 60 millions d'habitants, une économie diversifiée et développée, et une situation migratoire complexe : fuite des cerveaux parmi les professionnels qualifiés des sciences, des technologies, de l'ingénierie et de la médecine ; arrivée de travailleurs des pays voisins ; migrants sans papiers après des dépassements de visa ; disparités régionales ; et, depuis le dernier changement de gouvernement, des épisodes de xénophobie.",
-    "contextTitle": "Deux voisins",
-    "context": [
-      {"t": "Demokratia", "d": "Le principal pays d'origine des travailleurs migrants de Republika, avec un corridor de migration de main-d'œuvre établi de longue date."},
-      {"t": "Le Royaume de Lavande", "d": "Un pays voisin touché par un conflit armé. Les personnes déplacées de Lavande arrivent au sein d'un flux mixte plus large, qui compte de nombreuses femmes, des enfants et des mineurs non accompagnés."}
-    ],
-    "seatsTitle": "Sept sièges à la table",
-    "seats": [
-      {"t": "Gouvernement de Republika", "d": "Rédige la politique et doit la présenter au Parlement."},
-      {"t": "Demokratia", "d": "Protège ses ressortissants à l'étranger et le lien entre migration et développement."},
-      {"t": "Organisations d'employeurs", "d": "Font valoir les besoins du marché du travail et les compétences recherchées."},
-      {"t": "Syndicats", "d": "Défendent les droits des travailleurs et des conditions équitables, pour les nationaux comme pour les migrants."},
-      {"t": "Autorités locales", "d": "Vivent la politique sur le terrain et souhaitent une approche ascendante."},
-      {"t": "Société civile", "d": "Porte la voix des droits des migrants, de l'intégration et de la non-discrimination."},
-      {"t": "Conseil économique et social", "d": "L'organe tripartite qui examine le projet et rend un avis consolidé avant le vote."}
-    ],
-    "weekTitle": "Le déroulement de la semaine",
-    "week": [
-      {"d": "Mardi", "t": "Positions", "x": "Chaque groupe étudie son dossier et arrête ses priorités."},
-      {"d": "Mercredi", "t": "Consultations", "x": "Les groupes se rencontrent, négocient et cherchent des alliés."},
-      {"d": "Jeudi", "t": "Auditions", "x": "Le Conseil économique et social entend chaque mandant."},
-      {"d": "Vendredi", "t": "Le vote", "x": "La politique est présentée et soumise au vote."}
-    ],
-    "simTitle": "Avant Turin : LABMIG Prép",
-    "simLead": "Une simulation de 20 minutes, en français ou en anglais. Prenez l'un des trois sièges (gouvernement, syndicats ou employeurs) et affrontez trois décisions que la politique de Republika doit trancher. Le Conseil économique et social rend son avis sur vos choix.",
-    "simCta": "Jouer à LABMIG Prép",
-    "simNote": "Fictive et sans notation. Aucun de vos choix n'est enregistré ni transmis.",
-    "briefsNote": "[Dossiers des groupes et fiches de rôle disponibles sur l'eCampus : lien à ajouter]"
+  "turinGrid": "La semaine à Turin en un coup d'œil",
+  "slotNote": "Les cours optionnels en présentiel se déroulent en parallèle : vous suivez les deux que vous aurez choisis dans la section Cours optionnels."
+ },
+ "items": {
+  "w1a": {
+   "t": "[Titre du webinaire 1]",
+   "d": "[Brève description à confirmer]"
   },
-  "cohort": {
-    "kicker": "Promotion [2027]",
-    "title": "La traversée de l'Académie",
-    "lead": "D'où viennent les participantes et participants, en données agrégées. Chaque trajet mène à Turin.",
-    "empty": "La carte de la promotion s'affichera dès que la liste des participants sera disponible.",
-    "emptyPh": "[liste des participants en attente]",
-    "kpi": {"participants": "participants", "countries": "pays", "regions": "régions de l'OIT", "women": "femmes"},
-    "regions": {"Africa": "Afrique", "Americas": "Amériques", "Arab States": "États arabes", "Asia and the Pacific": "Asie et Pacifique", "Europe and Central Asia": "Europe et Asie centrale"},
-    "byCountry": "Par pays",
-    "byRegion": "Par région de l'OIT",
-    "byType": "Par type d'institution",
-    "gender": "Femmes et hommes",
-    "women": "Femmes",
-    "men": "Hommes",
-    "types": {"gov": "Gouvernement", "emp": "Organisations d'employeurs", "wrk": "Organisations de travailleurs", "cso": "Société civile", "io": "Organisations internationales"},
-    "privacy": "Données agrégées uniquement. Les noms, fonctions et coordonnées ne sont jamais publiés, et aucun chiffre ne croise le pays, le genre et l'institution d'une personne."
+  "w1b": {
+   "t": "[Titre du webinaire 2]",
+   "d": "[Brève description à confirmer]"
   },
-  "my": {
-    "kicker": "Uniquement sur cet appareil",
-    "title": "Mon Académie",
-    "lead": "Suivez votre progression vers les 200 points. Cochez ce que vous avez accompli : cette page le garde en mémoire sur cet appareil uniquement et ne transmet rien.",
-    "items": {"quiz": "Quiz hebdomadaire", "f2f": "Cours optionnel en présentiel", "online": "Cours optionnel en ligne", "group": "Travail de groupe LABMIG", "essay": "Essai final"},
-    "earned": "points cochés à ce jour",
-    "note": "Vos résultats officiels figurent sur l'eCampus. [Seuil de certification à confirmer]",
-    "reset": "Effacer mes coches",
-    "resetConfirm": "Effacer toutes les coches sur cet appareil ?",
-    "assessmentTitle": "La répartition des 200 points",
-    "col": {"activity": "Activité", "pts": "Points", "n": "Nombre", "total": "Total"}
+  "p1a": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
   },
-  "feedback": {
-    "kicker": "Espace du cours, phase pilote",
-    "title": "Dites-nous ce qui fonctionne",
-    "lead": "Cet espace du cours est en phase pilote. Cinq questions courtes, environ deux minutes, de façon anonyme.",
-    "cta": "Ouvrir le formulaire",
-    "ph": "[lien du formulaire sur l'eCampus]"
+  "p1b": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
   },
-  "footer": {
-    "pilot": "L'espace du cours est un nouvel outil, actuellement à l'essai. Votre avis nous aide à l'améliorer.",
-    "org": "Centre international de formation de l'OIT, Turin",
-    "contact": "[Adresse électronique de contact du cours]",
-    "privacy": "Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Votre langue, vos choix de cours optionnels et vos coches sont conservés uniquement dans votre navigateur."
+  "fq1": {
+   "t": "Forum et quiz de la semaine 1",
+   "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."
+  },
+  "w2a": {
+   "t": "[Titre du webinaire 3]",
+   "d": "[Brève description à confirmer]"
+  },
+  "w2b": {
+   "t": "[Titre du webinaire 4]",
+   "d": "[Brève description à confirmer]"
+  },
+  "p2a": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "p2b": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "fq2": {
+   "t": "Forum et quiz de la semaine 2",
+   "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."
+  },
+  "w3a": {
+   "t": "[Titre du webinaire 5]",
+   "d": "[Brève description à confirmer]"
+  },
+  "w3b": {
+   "t": "[Titre du webinaire 6]",
+   "d": "[Brève description à confirmer]"
+  },
+  "p3a": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "p3b": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "fq3": {
+   "t": "Forum et quiz de la semaine 3",
+   "d": "Partagez votre expérience sur le forum et répondez au quiz hebdomadaire."
+  },
+  "t1a": {
+   "t": "Ouverture de la semaine en présentiel",
+   "d": "[Accueil, présentations et lancement du travail de groupe LABMIG]"
+  },
+  "t1b": {
+   "t": "[Titre de la séance plénière]",
+   "d": "[Brève description à confirmer]"
+  },
+  "t1c": {
+   "t": "[Titre de la séance plénière]",
+   "d": "[Brève description à confirmer]"
+  },
+  "t2a": {
+   "t": "LABMIG : la politique de migration de main-d'œuvre de Republika",
+   "d": "Les groupes de parties prenantes préparent leurs positions."
+  },
+  "t2b": {
+   "t": "Cours optionnel en présentiel, premier choix",
+   "d": "Sessions parallèles : voir la section Cours optionnels."
+  },
+  "t2c": {
+   "t": "[Titre de la séance plénière]",
+   "d": "[Brève description à confirmer]"
+  },
+  "t3a": {
+   "t": "LABMIG : la politique de migration de main-d'œuvre de Republika",
+   "d": "Consultations entre les groupes de parties prenantes."
+  },
+  "t3b": {
+   "t": "Cours optionnel en présentiel, second choix",
+   "d": "Sessions parallèles : voir la section Cours optionnels."
+  },
+  "t3c": {
+   "t": "Visite d'étude",
+   "d": "[Destination et heure de départ à confirmer]"
+  },
+  "t4a": {
+   "t": "LABMIG : la politique de migration de main-d'œuvre de Republika",
+   "d": "Auditions du Conseil économique et social."
+  },
+  "t4b": {
+   "t": "Foire aux connaissances",
+   "d": "[Initiatives locales en faveur de l'intégration socio-économique des travailleurs migrants et des réfugiés, à confirmer]"
+  },
+  "t4c": {
+   "t": "[Titre de la séance plénière]",
+   "d": "[Brève description à confirmer]"
+  },
+  "t5a": {
+   "t": "LABMIG : derniers préparatifs",
+   "d": "Les groupes finalisent leurs contributions à la politique."
+  },
+  "t5b": {
+   "t": "Finale LABMIG et clôture officielle",
+   "d": "Présentation de la politique, vote sur son adoption et cérémonie de clôture."
+  },
+  "p5a": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "p5b": {
+   "t": "[Titre de la capsule de connaissances]",
+   "d": "Un court entretien enregistré, de 15 minutes au maximum. [Thème à confirmer]"
+  },
+  "fq5": {
+   "t": "Quiz final et mur des engagements",
+   "d": "Un dernier quiz, et un engagement public que vous emporterez avec vous."
+  },
+  "ess": {
+   "t": "Essai final",
+   "d": "[Consignes, longueur et date limite à confirmer]"
   }
+ },
+ "electives": {
+  "kicker": "Choisissez votre parcours",
+  "title": "Cours optionnels",
+  "lead": "Choisissez deux cours optionnels en ligne et deux cours optionnels en présentiel à Turin. Vos choix restent sur cet appareil ; enregistrez-les également sur l'eCampus.",
+  "online": "Cours optionnels en ligne",
+  "f2f": "Cours optionnels en présentiel à Turin",
+  "slot": "Créneau",
+  "slotA": "Mardi, fin de matinée",
+  "slotB": "Mercredi, fin de matinée",
+  "pick": "Choisir",
+  "picked": "Choisi",
+  "remove": "Retirer",
+  "tracks": "Parcours thématiques",
+  "tracksLead": "Vous ne savez pas par où commencer ? Un parcours regroupe des cours optionnels autour d'un même thème. Choisir un parcours présélectionne deux de ses cours en ligne.",
+  "useTrack": "Choisir ce parcours",
+  "myPath": "Mon parcours",
+  "pathEmpty": "Aucun choix pour le moment.",
+  "rules": "Deux cours en ligne et deux cours en présentiel, un cours en présentiel par créneau.",
+  "full": "Vous en avez déjà choisi deux. Retirez-en un pour en choisir un autre.",
+  "slotTaken": "Vous avez déjà choisi un cours sur ce créneau.",
+  "exportCal": "Ajouter mes cours optionnels à Turin à mon agenda",
+  "complete": "Votre parcours est complet.",
+  "count": "{n} sur {max}",
+  "on1": {
+   "t": "[Cours optionnel en ligne 1]",
+   "d": "[Description à confirmer]"
+  },
+  "on2": {
+   "t": "[Cours optionnel en ligne 2]",
+   "d": "[Description à confirmer]"
+  },
+  "on3": {
+   "t": "[Cours optionnel en ligne 3]",
+   "d": "[Description à confirmer]"
+  },
+  "on4": {
+   "t": "[Cours optionnel en ligne 4]",
+   "d": "[Description à confirmer]"
+  },
+  "on5": {
+   "t": "[Cours optionnel en ligne 5]",
+   "d": "[Description à confirmer]"
+  },
+  "on6": {
+   "t": "[Cours optionnel en ligne 6]",
+   "d": "[Description à confirmer]"
+  },
+  "on7": {
+   "t": "[Cours optionnel en ligne 7]",
+   "d": "[Description à confirmer]"
+  },
+  "on8": {
+   "t": "[Cours optionnel en ligne 8]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f1": {
+   "t": "[Cours optionnel en présentiel 1]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f2": {
+   "t": "[Cours optionnel en présentiel 2]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f3": {
+   "t": "[Cours optionnel en présentiel 3]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f4": {
+   "t": "[Cours optionnel en présentiel 4]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f5": {
+   "t": "[Cours optionnel en présentiel 5]",
+   "d": "[Description à confirmer]"
+  },
+  "f2f6": {
+   "t": "[Cours optionnel en présentiel 6]",
+   "d": "[Description à confirmer]"
+  },
+  "trA": {
+   "t": "[Nom du parcours A]",
+   "d": "[Thème à confirmer]"
+  },
+  "trB": {
+   "t": "[Nom du parcours B]",
+   "d": "[Thème à confirmer]"
+  },
+  "trC": {
+   "t": "[Nom du parcours C]",
+   "d": "[Thème à confirmer]"
+  }
+ },
+ "labmig": {
+  "kicker": "Travail de groupe · 40 points",
+  "title": "LABMIG : adopter une politique de migration de main-d'œuvre équitable et efficace",
+  "lead": "Le jeu de rôle de l'Académie. Republika doit adopter une nouvelle politique de migration de main-d'œuvre, et chaque partie prenante a sa place à la table. Votre groupe occupe l'un de ces sièges pendant toute la semaine à Turin.",
+  "motto": [
+   "Apprendre",
+   "Jouer",
+   "Agir"
+  ],
+  "countryTitle": "Le pays : Republika",
+  "country": "Environ 60 millions d'habitants, une économie diversifiée et développée, et une situation migratoire complexe : fuite des cerveaux parmi les professionnels qualifiés des sciences, des technologies, de l'ingénierie et de la médecine ; arrivée de travailleurs des pays voisins ; migrants sans papiers après des dépassements de visa ; disparités régionales ; et, depuis le dernier changement de gouvernement, des épisodes de xénophobie.",
+  "contextTitle": "Deux voisins",
+  "context": [
+   {
+    "t": "Demokratia",
+    "d": "Le principal pays d'origine des travailleurs migrants de Republika, avec un corridor de migration de main-d'œuvre établi de longue date."
+   },
+   {
+    "t": "Le Royaume de Lavande",
+    "d": "Un pays voisin touché par un conflit armé. Les personnes déplacées de Lavande arrivent au sein d'un flux mixte plus large, qui compte de nombreuses femmes, des enfants et des mineurs non accompagnés."
+   }
+  ],
+  "seatsTitle": "Sept sièges à la table",
+  "seats": [
+   {
+    "t": "Gouvernement de Republika",
+    "d": "Rédige la politique et doit la présenter au Parlement."
+   },
+   {
+    "t": "Demokratia",
+    "d": "Protège ses ressortissants à l'étranger et le lien entre migration et développement."
+   },
+   {
+    "t": "Organisations d'employeurs",
+    "d": "Font valoir les besoins du marché du travail et les compétences recherchées."
+   },
+   {
+    "t": "Syndicats",
+    "d": "Défendent les droits des travailleurs et des conditions équitables, pour les nationaux comme pour les migrants."
+   },
+   {
+    "t": "Autorités locales",
+    "d": "Vivent la politique sur le terrain et souhaitent une approche ascendante."
+   },
+   {
+    "t": "Société civile",
+    "d": "Porte la voix des droits des migrants, de l'intégration et de la non-discrimination."
+   },
+   {
+    "t": "Conseil économique et social",
+    "d": "L'organe tripartite qui examine le projet et rend un avis consolidé avant le vote."
+   }
+  ],
+  "weekTitle": "Le déroulement de la semaine",
+  "week": [
+   {
+    "d": "Mardi",
+    "t": "Positions",
+    "x": "Chaque groupe étudie son dossier et arrête ses priorités."
+   },
+   {
+    "d": "Mercredi",
+    "t": "Consultations",
+    "x": "Les groupes se rencontrent, négocient et cherchent des alliés."
+   },
+   {
+    "d": "Jeudi",
+    "t": "Auditions",
+    "x": "Le Conseil économique et social entend chaque mandant."
+   },
+   {
+    "d": "Vendredi",
+    "t": "Le vote",
+    "x": "La politique est présentée et soumise au vote."
+   }
+  ],
+  "simTitle": "Avant Turin : LABMIG Prép",
+  "simLead": "Une simulation de 20 minutes, en français ou en anglais. Prenez l'un des trois sièges (gouvernement, syndicats ou employeurs) et affrontez trois décisions que la politique de Republika doit trancher. Le Conseil économique et social rend son avis sur vos choix.",
+  "simCta": "Jouer à LABMIG Prép",
+  "simNote": "Fictive et sans notation. Aucun de vos choix n'est enregistré ni transmis.",
+  "briefsNote": "[Dossiers des groupes et fiches de rôle disponibles sur l'eCampus : lien à ajouter]",
+  "simDisclaim": "Cet outil d’apprentissage repose sur un scénario fictif. Ses appréciations reflètent la lecture que fait l’équipe du cours des normes et des orientations de l’OIT ; elles ne constituent pas des positions officielles de l’OIT."
+ },
+ "cohort": {
+  "kicker": "Promotion [2027]",
+  "title": "La traversée de l'Académie",
+  "lead": "D'où viennent les participantes et participants, en données agrégées. Chaque trajet mène à Turin.",
+  "empty": "La carte de la promotion s'affichera dès que la liste des participants sera disponible.",
+  "emptyPh": "[liste des participants en attente]",
+  "kpi": {
+   "participants": "participants",
+   "countries": "pays",
+   "regions": "régions de l'OIT",
+   "women": "femmes"
+  },
+  "regions": {
+   "Africa": "Afrique",
+   "Americas": "Amériques",
+   "Arab States": "États arabes",
+   "Asia and the Pacific": "Asie et Pacifique",
+   "Europe and Central Asia": "Europe et Asie centrale"
+  },
+  "byCountry": "Par pays",
+  "byRegion": "Par région de l'OIT",
+  "byType": "Par type d'institution",
+  "gender": "Femmes et hommes",
+  "women": "Femmes",
+  "men": "Hommes",
+  "types": {
+   "gov": "Gouvernement",
+   "emp": "Organisations d'employeurs",
+   "wrk": "Organisations de travailleurs",
+   "cso": "Société civile",
+   "io": "Organisations internationales"
+  },
+  "privacy": "Données agrégées uniquement. Les noms, fonctions et coordonnées ne sont jamais publiés, et aucun chiffre ne croise le pays, le genre et l'institution d'une personne."
+ },
+ "my": {
+  "kicker": "Uniquement sur cet appareil",
+  "title": "Mon Académie",
+  "lead": "Suivez votre progression vers les 200 points. Cochez ce que vous avez accompli : cette page le garde en mémoire sur cet appareil uniquement et ne transmet rien.",
+  "items": {
+   "quiz": "Quiz hebdomadaire",
+   "f2f": "Cours optionnel en présentiel",
+   "online": "Cours optionnel en ligne",
+   "group": "Travail de groupe LABMIG",
+   "essay": "Essai final"
+  },
+  "earned": "points cochés à ce jour",
+  "note": "Vos résultats officiels figurent sur l'eCampus. [Seuil de certification à confirmer]",
+  "reset": "Effacer mes coches",
+  "resetConfirm": "Effacer toutes les coches sur cet appareil ?",
+  "assessmentTitle": "La répartition des 200 points",
+  "col": {
+   "activity": "Activité",
+   "pts": "Points",
+   "n": "Nombre",
+   "total": "Total"
+  }
+ },
+ "feedback": {
+  "kicker": "Espace du cours, phase pilote",
+  "title": "Dites-nous ce qui fonctionne",
+  "lead": "Cet espace du cours est en phase pilote. Cinq questions courtes, environ deux minutes, de façon anonyme.",
+  "cta": "Ouvrir le formulaire",
+  "ph": "[lien du formulaire sur l'eCampus]"
+ },
+ "footer": {
+  "pilot": "L'espace du cours est un nouvel outil, actuellement à l'essai. Votre avis nous aide à l'améliorer.",
+  "org": "Centre international de formation de l'OIT, Turin",
+  "contact": "[Adresse électronique de contact du cours]",
+  "privacy": "Ce site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Votre langue, vos choix de cours optionnels et vos coches sont conservés uniquement dans votre navigateur."
+ }
 }
