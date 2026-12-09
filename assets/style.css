@@ -334,3 +334,6 @@ ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-left:20px
 
 /* Full width layout (9 Dec 2026): content uses the whole screen width */
 .wrap{max-width:none;padding-left:clamp(16px,3.2vw,56px);padding-right:clamp(16px,3.2vw,56px)}.lead,.hero h1{max-width:none}.sim{max-width:none;padding-left:clamp(16px,3.2vw,56px);padding-right:clamp(16px,3.2vw,56px)}
+
+/* Footer logo (9 Dec 2026): white logo on the dark footer, EN or FR with the language */
+.foot-logo{display:block;width:150px;height:auto;margin:0 0 12px}

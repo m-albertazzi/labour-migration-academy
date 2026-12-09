@@ -78,7 +78,7 @@ function renderChrome(){
   document.getElementById('langGroup').setAttribute('aria-label',T('ui.langLabel'));
   document.querySelector('.skip').textContent=T('ui.skip');
   var fb=S.P.settings.feedbackUrl;
-  document.getElementById('foot').innerHTML='<div class="wrap cols"><div><strong>'+RT('meta.title')+'</strong><p>'+RT('footer.pilot')+' '+(fb?'<a href="'+esc(fb)+'" target="_blank" rel="noopener">'+RT('feedback.cta')+'</a>':R(T('feedback.ph')))+'</p><p class="small">'+RT('footer.privacy')+'</p></div><div><p>'+RT('footer.org')+'</p><p>'+RT('footer.contact')+'</p><p><a href="?lang='+(S.lang==='en'?'fr':'en')+'#'+S.view+'" data-swap>'+RT('ui.langSwitch')+'</a></p></div></div>';
+  document.getElementById('foot').innerHTML='<div class="wrap cols"><div><strong>'+RT('meta.title')+'</strong><p>'+RT('footer.pilot')+' '+(fb?'<a href="'+esc(fb)+'" target="_blank" rel="noopener">'+RT('feedback.cta')+'</a>':R(T('feedback.ph')))+'</p><p class="small">'+RT('footer.privacy')+'</p></div><div><img class="foot-logo" src="assets/ITCILO_logo_white_'+(S.lang==='fr'?'FR':'EN')+'.png" alt="'+(S.lang==='fr'?'Centre international de formation de l’OIT':'International Training Centre of the ILO')+'" width="355" height="161"><p>'+RT('footer.org')+'</p><p>'+RT('footer.contact')+'</p><p><a href="?lang='+(S.lang==='en'?'fr':'en')+'#'+S.view+'" data-swap>'+RT('ui.langSwitch')+'</a></p></div></div>';
 }
 
 /* ---------- views ---------- */
