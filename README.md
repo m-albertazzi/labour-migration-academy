@@ -29,7 +29,7 @@ placeholder to replace once the 2027 agenda is confirmed. The simulation is **pe
 All content lives in `content/`. No HTML editing is needed for routine updates.
 
 - `content/en.json` and `content/fr.json`: every interface and content string, same keys in both files.
-  Run `python3 tools/keys.py` to check that both files have exactly the same keys.
+  Keep the keys identical in both files: a missing key shows in the page as its key name.
 - `content/programme.json`:
   - `settings`: `edition`, `zoomUrl`, `feedbackUrl`, `heroImage`, `showPlaceholders` (set to `false` for launch).
   - `items`: one object per session. Set `d` to the date (`2027-05-04`), `s` and `e` to Turin times (`10:00`).
