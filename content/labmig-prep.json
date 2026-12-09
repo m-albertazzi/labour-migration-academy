@@ -1,0 +1,970 @@
+{
+  "meta": {
+    "id": "labmig-prep",
+    "version": "0.1",
+    "versionDate": {
+      "en": "9 December 2026",
+      "fr": "9 décembre 2026"
+    },
+    "status": {
+      "en": "Pending technical validation",
+      "fr": "En attente de validation technique"
+    },
+    "title": {
+      "en": "LABMIG Prep",
+      "fr": "LABMIG Prép"
+    },
+    "subtitle": {
+      "en": "Three decisions on Republika's labour migration policy, seen from your seat at the table",
+      "fr": "Trois décisions sur la politique de migration de main-d'œuvre de Republika, vues depuis votre siège"
+    },
+    "course": {
+      "en": "Labour Migration Academy",
+      "fr": "Académie sur les migrations de main-d'œuvre"
+    },
+    "activityCode": "[ACTIVITY CODE 2027]",
+    "author": "E.D.T. Maciel Treinamento e Consultoria",
+    "learners": {
+      "en": "Participants of the Labour Migration Academy: officials of governments, workers' and employers' organizations, civil society and international organizations",
+      "fr": "Participantes et participants de l'Académie sur les migrations de main-d'œuvre : représentants des gouvernements, des organisations de travailleurs et d'employeurs, de la société civile et des organisations internationales"
+    },
+    "duration": {
+      "en": "15 to 25 minutes",
+      "fr": "15 à 25 minutes"
+    },
+    "modality": {
+      "en": "Self-paced, individual, online (Course Hub), in English or French; debriefed in the Turin week",
+      "fr": "En autonomie, individuelle, en ligne (espace du cours), en français ou en anglais ; débriefing pendant la semaine à Turin"
+    },
+    "timing": {
+      "en": "Week 3, before the Turin week",
+      "fr": "Semaine 3, avant la semaine à Turin"
+    },
+    "liveUrl": "[LIVE URL: https://m-albertazzi.github.io/labour-migration-academy/simulation.html, to be confirmed once GitHub Pages is enabled]"
+  },
+  "purpose": {
+    "en": "LABMIG Prep prepares participants for the LABMIG group work in Turin, where seven stakeholder groups negotiate Republika's labour migration policy before the Economic and Social Council gives its opinion and the policy is put to the vote. The simulation uses the same country and the three questions every group will meet: workers in an irregular situation, admission and recruitment from Demokratia, and people displaced from Lavender. Playing one seat, and then another, shows how the same choice looks from different sides of the table.",
+    "fr": "LABMIG Prép prépare au travail de groupe LABMIG à Turin, où sept groupes de parties prenantes négocient la politique de migration de main-d'œuvre de Republika avant que le Conseil économique et social ne rende son avis et que la politique ne soit soumise au vote. La simulation reprend le même pays et les trois questions que chaque groupe rencontrera : les travailleurs en situation irrégulière, l'admission et le recrutement depuis Demokratia, et les personnes déplacées de Lavande. Jouer un siège, puis un autre, montre comment un même choix se présente de part et d'autre de la table."
+  },
+  "objectives": [
+    {
+      "en": "Analyse a labour migration policy choice from the perspective of government, workers and employers, and identify where their interests meet",
+      "fr": "Analyser un choix de politique de migration de main-d'œuvre du point de vue du gouvernement, des travailleurs et des employeurs, et repérer les points de convergence"
+    },
+    {
+      "en": "Apply international labour standards and ILO guidance to regularisation, fair recruitment and the labour market access of displaced persons",
+      "fr": "Appliquer les normes internationales du travail et les orientations de l'OIT à la régularisation, au recrutement équitable et à l'accès au marché du travail des personnes déplacées"
+    },
+    {
+      "en": "Assess how social dialogue shapes the legitimacy and durability of a labour migration policy",
+      "fr": "Évaluer la manière dont le dialogue social influe sur la légitimité et la durabilité d'une politique de migration de main-d'œuvre"
+    }
+  ],
+  "intro": {
+    "lead": {
+      "en": "Republika, a country of about 60 million people, must adopt a new labour migration policy. Skilled professionals are leaving, workers keep arriving from Demokratia, many migrants are undocumented after their visas expired, and people displaced by the conflict in Lavender are crossing the border. Since the last change of government, xenophobic incidents have multiplied.",
+      "fr": "Republika, un pays d'environ 60 millions d'habitants, doit adopter une nouvelle politique de migration de main-d'œuvre. Des professionnels qualifiés partent, des travailleurs continuent d'arriver de Demokratia, de nombreux migrants sont sans papiers après l'expiration de leur visa, et des personnes déplacées par le conflit au Lavande franchissent la frontière. Depuis le dernier changement de gouvernement, les incidents xénophobes se sont multipliés."
+    },
+    "choose": {
+      "en": "Choose your seat. The decisions are the same for everyone; what is at stake for you is not.",
+      "fr": "Choisissez votre siège. Les décisions sont les mêmes pour tous ; ce qui est en jeu pour vous ne l'est pas."
+    },
+    "how": [
+      {
+        "en": "Three decisions, the three questions every LABMIG group will face in Turin.",
+        "fr": "Trois décisions, les trois questions que chaque groupe LABMIG rencontrera à Turin."
+      },
+      {
+        "en": "Three indicators measure the policy: rights protection, labour market fit and social cohesion. A fourth measures the trust of your own constituency.",
+        "fr": "Trois indicateurs mesurent la politique : protection des droits, adéquation au marché du travail et cohésion sociale. Un quatrième mesure la confiance de vos propres mandants."
+      },
+      {
+        "en": "At the end, the Economic and Social Council gives its opinion, and your constituency gives its verdict on you.",
+        "fr": "À la fin, le Conseil économique et social rend son avis, et vos mandants rendent leur verdict sur votre action."
+      },
+      {
+        "en": "No score, no right answer, nothing recorded. Play again from another seat.",
+        "fr": "Pas de note, pas de bonne réponse, rien n'est enregistré. Rejouez depuis un autre siège."
+      }
+    ]
+  },
+  "seats": [
+    {
+      "id": "gov",
+      "icon": {
+        "en": "GR",
+        "fr": "GR"
+      },
+      "name": {
+        "en": "Government of Republika",
+        "fr": "Gouvernement de Republika"
+      },
+      "brief": {
+        "en": "You lead the Ministry of Labour's team drafting the policy. You need a text that Parliament will pass, that the Economic and Social Council can support, and that a government elected on a tough migration platform can defend.",
+        "fr": "Vous dirigez l'équipe du ministère du Travail qui rédige la politique. Il vous faut un texte que le Parlement adoptera, que le Conseil économique et social pourra soutenir, et qu'un gouvernement élu sur un programme migratoire strict pourra défendre."
+      }
+    },
+    {
+      "id": "tu",
+      "icon": {
+        "en": "TU",
+        "fr": "SY"
+      },
+      "name": {
+        "en": "Trade unions",
+        "fr": "Syndicats"
+      },
+      "brief": {
+        "en": "You speak for the trade union confederation. Your members include nationals worried about wages and migrant workers who face abuse. Your test for any measure: does it protect all workers, or does it divide them?",
+        "fr": "Vous parlez au nom de la confédération syndicale. Vos membres comptent des nationaux inquiets pour les salaires et des travailleurs migrants exposés aux abus. Votre critère pour toute mesure : protège-t-elle tous les travailleurs, ou les divise-t-elle ?"
+      }
+    },
+    {
+      "id": "emp",
+      "icon": {
+        "en": "EO",
+        "fr": "OE"
+      },
+      "name": {
+        "en": "Employers' organizations",
+        "fr": "Organisations d'employeurs"
+      },
+      "brief": {
+        "en": "You represent the employers' federation. Your members face shortages in agriculture, care, construction and technology, and want predictable rules. Your test: can businesses hire the skills they need, legally and quickly?",
+        "fr": "Vous représentez la fédération des employeurs. Vos membres font face à des pénuries dans l'agriculture, les soins, le bâtiment et les technologies, et veulent des règles prévisibles. Votre critère : les entreprises peuvent-elles recruter les compétences dont elles ont besoin, légalement et rapidement ?"
+      }
+    }
+  ],
+  "indicators": [
+    {
+      "id": "rights",
+      "start": 45,
+      "label": {
+        "en": "Rights protection",
+        "fr": "Protection des droits"
+      },
+      "desc": {
+        "en": "How far the policy protects the rights of all workers, migrants and nationals alike",
+        "fr": "Dans quelle mesure la politique protège les droits de tous les travailleurs, migrants comme nationaux"
+      }
+    },
+    {
+      "id": "market",
+      "start": 50,
+      "label": {
+        "en": "Labour market fit",
+        "fr": "Adéquation au marché du travail"
+      },
+      "desc": {
+        "en": "How well the policy matches labour and skills needs with regular, workable channels",
+        "fr": "Dans quelle mesure la politique répond aux besoins de main-d'œuvre et de compétences par des voies régulières et applicables"
+      }
+    },
+    {
+      "id": "cohesion",
+      "start": 45,
+      "label": {
+        "en": "Social cohesion",
+        "fr": "Cohésion sociale"
+      },
+      "desc": {
+        "en": "Public trust, local integration and the absence of a two-tier labour market",
+        "fr": "Confiance du public, intégration locale et absence de marché du travail à deux vitesses"
+      }
+    },
+    {
+      "id": "mandate",
+      "start": 50,
+      "label": {
+        "en": "Your constituency's trust",
+        "fr": "Confiance de vos mandants"
+      },
+      "desc": {
+        "en": "Whether the people you represent still stand behind you",
+        "fr": "Si les personnes que vous représentez vous soutiennent toujours"
+      }
+    }
+  ],
+  "engine": {
+    "scale": 7
+  },
+  "order": [
+    "d1",
+    "d2",
+    "d3"
+  ],
+  "scenes": {
+    "d1": {
+      "number": 1,
+      "title": {
+        "en": "Workers in the shadows",
+        "fr": "Les travailleurs de l'ombre"
+      },
+      "text": {
+        "en": "An estimated 400,000 foreign workers live in Republika in an irregular situation, most after their visas expired. They work in agriculture, construction and care, often for less than the minimum wage. The Economic and Social Council has asked that the policy include a clear framework for them. The new government's supporters want tougher enforcement.",
+        "fr": "On estime à 400 000 le nombre de travailleurs étrangers en situation irrégulière à Republika, la plupart après l'expiration de leur visa. Ils travaillent dans l'agriculture, le bâtiment et les soins, souvent en dessous du salaire minimum. Le Conseil économique et social a demandé que la politique prévoie un cadre clair à leur égard. Les partisans du nouveau gouvernement réclament un durcissement des contrôles."
+      },
+      "stake": {
+        "gov": {
+          "en": "Parliament's majority campaigned against 'amnesties'. Your minister needs a solution that does not look like one.",
+          "fr": "La majorité parlementaire a fait campagne contre les « amnisties ». Votre ministre a besoin d'une solution qui n'en ait pas l'air."
+        },
+        "tu": {
+          "en": "Undercutting by undocumented work drags down wages in your sectors. Your migrant members fear deportation if they report abuse.",
+          "fr": "Le travail non déclaré tire les salaires vers le bas dans vos secteurs. Vos membres migrants craignent l'expulsion s'ils dénoncent des abus."
+        },
+        "emp": {
+          "en": "Many of your members employ these workers and cannot replace them. You also want an end to unfair competition from firms that rely on undeclared work.",
+          "fr": "Beaucoup de vos membres emploient ces travailleurs et ne peuvent pas les remplacer. Vous voulez aussi mettre fin à la concurrence déloyale des entreprises qui recourent au travail non déclaré."
+        }
+      },
+      "variants": [],
+      "question": {
+        "en": "What does the policy say about workers in an irregular situation?",
+        "fr": "Que prévoit la politique pour les travailleurs en situation irrégulière ?"
+      },
+      "options": [
+        {
+          "id": "d1a",
+          "label": {
+            "en": "A permanent, criteria-based regularisation route, open to workers' own applications and overseen by a tripartite committee",
+            "fr": "Une voie de régularisation permanente, fondée sur des critères, ouverte aux demandes des travailleurs eux-mêmes et supervisée par un comité tripartite"
+          },
+          "note": {
+            "en": "Clear criteria such as work record and length of stay, no employer veto, protection against retaliation.",
+            "fr": "Des critères clairs comme le parcours professionnel et la durée de séjour, sans droit de veto de l'employeur, avec une protection contre les représailles."
+          },
+          "consequence": {
+            "en": "The route opens after a hard debate. Applications come in steadily rather than in a rush, wages in the sectors concerned start to rise as workers can change employer, and labour inspectors receive more complaints about abusive conditions. The government faces criticism from its own supporters, but the tripartite committee gives it cover: employers and unions signed the criteria together.",
+            "fr": "La voie s'ouvre après un débat difficile. Les demandes arrivent de manière régulière plutôt que massive, les salaires des secteurs concernés commencent à augmenter car les travailleurs peuvent changer d'employeur, et l'inspection du travail reçoit davantage de plaintes pour conditions abusives. Le gouvernement est critiqué par ses propres partisans, mais le comité tripartite lui offre une protection : employeurs et syndicats ont signé les critères ensemble."
+          },
+          "instrument": {
+            "en": "The Migrant Workers (Supplementary Provisions) Convention, 1975 (No. 143), Article 9(1), provides that workers whose situation is irregular enjoy equality of treatment for rights arising out of past employment, such as remuneration and social security; Article 9(4) confirms that States may give persons residing or working illegally the right to stay and take up legal employment. The ILO Multilateral Framework on Labour Migration (2006) encourages social dialogue in labour migration policy.",
+            "fr": "La convention (nº 143) sur les travailleurs migrants (dispositions complémentaires), 1975, article 9, paragraphe 1, prévoit que les travailleurs en situation irrégulière bénéficient de l'égalité de traitement pour les droits découlant d'emplois antérieurs, tels que la rémunération et la sécurité sociale ; le paragraphe 4 du même article confirme que les États peuvent accorder aux personnes qui résident ou travaillent illégalement le droit de rester et d'occuper un emploi légal. Le Cadre multilatéral de l'OIT pour les migrations de main-d'œuvre (2006) encourage le dialogue social dans les politiques de migration de main-d'œuvre."
+          },
+          "practice": {
+            "en": "Permanent, criteria-based mechanisms avoid the stop and start of one-off programmes and the 'pull' arguments made against them. Allowing workers to apply without depending on their employer reduces the risk of abuse during the process.",
+            "fr": "Les mécanismes permanents fondés sur des critères évitent les à-coups des programmes ponctuels et les arguments d'« appel d'air » avancés contre eux. Permettre aux travailleurs de déposer eux-mêmes leur demande, sans dépendre de leur employeur, réduit le risque d'abus pendant la procédure."
+          },
+          "effects": {
+            "rights": 3,
+            "market": 1,
+            "cohesion": -1
+          },
+          "mandate": {
+            "gov": -2,
+            "tu": 3,
+            "emp": 1
+          },
+          "sets": [
+            "tripartite_review"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: the regularisation criteria you would defend, who applies, and who oversees the process.",
+            "fr": "Pour votre groupe LABMIG : les critères de régularisation que vous défendriez, qui dépose la demande et qui supervise la procédure."
+          }
+        },
+        {
+          "id": "d1b",
+          "label": {
+            "en": "A one-off six-month window, with applications sponsored by employers",
+            "fr": "Une fenêtre unique de six mois, avec des demandes parrainées par les employeurs"
+          },
+          "note": {
+            "en": "A single exercise, presented as exceptional, that employers can use for the workers they want to keep.",
+            "fr": "Un exercice unique, présenté comme exceptionnel, que les employeurs peuvent utiliser pour les travailleurs qu'ils souhaitent garder."
+          },
+          "consequence": {
+            "en": "About a third of the workers concerned are regularised. Those whose employers refuse to sponsor them, often the most exploited, remain undocumented, and some employers charge workers for the sponsorship. When the window closes, the number of workers in an irregular situation starts to grow again.",
+            "fr": "Environ un tiers des travailleurs concernés sont régularisés. Ceux dont l'employeur refuse de parrainer la demande, souvent les plus exploités, restent sans papiers, et certains employeurs font payer le parrainage aux travailleurs. À la fermeture de la fenêtre, le nombre de travailleurs en situation irrégulière recommence à augmenter."
+          },
+          "instrument": {
+            "en": "Convention No. 143, Article 9(1), still protects rights arising out of past employment for those left out. ILO guidance on fair recruitment provides that no recruitment fees or related costs should be charged to workers, which applies to sponsorship payments demanded by employers.",
+            "fr": "La convention nº 143, article 9, paragraphe 1, continue de protéger les droits découlant d'emplois antérieurs pour les personnes laissées de côté. Les orientations de l'OIT sur le recrutement équitable prévoient qu'aucuns frais de recrutement ni coûts connexes ne doivent être facturés aux travailleurs, ce qui s'applique aux paiements de parrainage exigés par les employeurs."
+          },
+          "practice": {
+            "en": "One-off programmes are politically easier to present, but they tend to leave out the most vulnerable and need to be repeated. Employer sponsorship can deepen dependency.",
+            "fr": "Les programmes ponctuels sont politiquement plus faciles à présenter, mais ils laissent souvent de côté les plus vulnérables et doivent être répétés. Le parrainage par l'employeur peut accroître la dépendance."
+          },
+          "effects": {
+            "rights": 1,
+            "market": 1,
+            "cohesion": 0
+          },
+          "mandate": {
+            "gov": 1,
+            "tu": 0,
+            "emp": 2
+          },
+          "sets": [
+            "amnesty"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: who would be left out of a one-off, employer-sponsored window, and what would happen to them afterwards.",
+            "fr": "Pour votre groupe LABMIG : qui serait exclu d'une fenêtre unique parrainée par les employeurs, et ce qu'il adviendrait de ces personnes ensuite."
+          }
+        },
+        {
+          "id": "d1c",
+          "label": {
+            "en": "No regularisation: more workplace raids and faster returns",
+            "fr": "Pas de régularisation : davantage de contrôles sur les lieux de travail et des retours plus rapides"
+          },
+          "note": {
+            "en": "Labour inspectors are asked to check residence status during inspections.",
+            "fr": "Les inspecteurs du travail sont chargés de vérifier le statut de séjour lors des contrôles."
+          },
+          "consequence": {
+            "en": "The government's supporters applaud. Workers in an irregular situation stop reporting unpaid wages and accidents for fear of being reported themselves, and undeclared work moves deeper into the informal economy. Several sectors lose workers they cannot replace; prices of seasonal produce rise.",
+            "fr": "Les partisans du gouvernement applaudissent. Les travailleurs en situation irrégulière cessent de signaler les salaires impayés et les accidents de peur d'être eux-mêmes dénoncés, et le travail non déclaré s'enfonce davantage dans l'économie informelle. Plusieurs secteurs perdent des travailleurs qu'ils ne peuvent pas remplacer ; les prix des produits saisonniers augmentent."
+          },
+          "instrument": {
+            "en": "Under the Labour Inspection Convention, 1947 (No. 81), Article 3, the primary duty of labour inspection is to enforce conditions of work and the protection of workers, and further duties must not interfere with it. Convention No. 143, Article 9(1), protects rights arising out of past employment whatever a worker's status.",
+            "fr": "En vertu de la convention (nº 81) sur l'inspection du travail, 1947, article 3, la fonction principale de l'inspection du travail est de veiller à l'application des conditions de travail et à la protection des travailleurs, et les autres fonctions ne doivent pas faire obstacle à son exercice. La convention nº 143, article 9, paragraphe 1, protège les droits découlant d'emplois antérieurs, quel que soit le statut du travailleur."
+          },
+          "practice": {
+            "en": "When inspections double as immigration checks, abused workers stop coming forward, and inspection loses its main source of information on exploitation.",
+            "fr": "Lorsque les inspections servent aussi de contrôles migratoires, les travailleurs victimes d'abus ne se manifestent plus, et l'inspection perd sa principale source d'information sur l'exploitation."
+          },
+          "effects": {
+            "rights": -3,
+            "market": -2,
+            "cohesion": 1
+          },
+          "mandate": {
+            "gov": 2,
+            "tu": -3,
+            "emp": -2
+          },
+          "sets": [
+            "enforcement_only"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: what labour inspection should do in a policy that also controls migration, and how to keep the two apart.",
+            "fr": "Pour votre groupe LABMIG : le rôle de l'inspection du travail dans une politique qui contrôle aussi les migrations, et la manière de séparer les deux fonctions."
+          }
+        }
+      ]
+    },
+    "d2": {
+      "number": 2,
+      "title": {
+        "en": "The Demokratia corridor",
+        "fr": "Le corridor de Demokratia"
+      },
+      "text": {
+        "en": "Republika is losing doctors and engineers to richer countries, while farms, care homes and building sites need workers. Demokratia, the main country of origin, proposes a bilateral agreement. Private recruitment agencies in both countries are known to charge workers high fees. Employers want speed; Demokratia wants its nationals protected.",
+        "fr": "Republika perd des médecins et des ingénieurs au profit de pays plus riches, tandis que les exploitations agricoles, les maisons de soins et les chantiers manquent de travailleurs. Demokratia, principal pays d'origine, propose un accord bilatéral. Les agences de recrutement privées des deux pays sont connues pour facturer des frais élevés aux travailleurs. Les employeurs veulent de la rapidité ; Demokratia veut que ses ressortissants soient protégés."
+      },
+      "stake": {
+        "gov": {
+          "en": "You must show results on shortages before the next budget, without being accused of opening the doors.",
+          "fr": "Vous devez obtenir des résultats sur les pénuries avant le prochain budget, sans être accusé d'ouvrir les portes."
+        },
+        "tu": {
+          "en": "You fear a two-tier workforce of migrants who cannot change employer or complain.",
+          "fr": "Vous craignez une main-d'œuvre à deux vitesses, composée de migrants qui ne peuvent ni changer d'employeur ni se plaindre."
+        },
+        "emp": {
+          "en": "Your members need workers this season, and they want to choose them.",
+          "fr": "Vos membres ont besoin de travailleurs dès cette saison, et veulent pouvoir les choisir."
+        }
+      },
+      "variants": [
+        {
+          "flag": "tripartite_review",
+          "text": {
+            "en": "The tripartite committee created for regularisation offers to carry out the labour market needs assessment.",
+            "fr": "Le comité tripartite créé pour la régularisation propose de réaliser l'évaluation des besoins du marché du travail."
+          }
+        },
+        {
+          "flag": "enforcement_only",
+          "text": {
+            "en": "Demokratia's minister warns that the raids on its nationals put any agreement at risk.",
+            "fr": "Le ministre de Demokratia avertit que les contrôles visant ses ressortissants compromettent tout accord."
+          }
+        },
+        {
+          "flag": "amnesty",
+          "text": {
+            "en": "Demokratia raises complaints from its nationals who were charged for employer sponsorship.",
+            "fr": "Demokratia fait état de plaintes de ses ressortissants à qui l'on a fait payer le parrainage par l'employeur."
+          }
+        }
+      ],
+      "question": {
+        "en": "How should Republika admit and recruit the workers it needs?",
+        "fr": "Comment Republika doit-elle admettre et recruter les travailleurs dont elle a besoin ?"
+      },
+      "options": [
+        {
+          "id": "d2a",
+          "label": {
+            "en": "A bilateral agreement with Demokratia, built on a needs assessment with the social partners",
+            "fr": "Un accord bilatéral avec Demokratia, fondé sur une évaluation des besoins menée avec les partenaires sociaux"
+          },
+          "note": {
+            "en": "Recruitment through public employment services and licensed agencies, no recruitment fees or related costs charged to workers, equal treatment, skills recognition and social security coordination.",
+            "fr": "Recrutement par les services publics de l'emploi et des agences agréées, aucuns frais de recrutement ni coûts connexes facturés aux travailleurs, égalité de traitement, reconnaissance des compétences et coordination de la sécurité sociale."
+          },
+          "consequence": {
+            "en": "Negotiating the agreement takes six months, and employers grumble about the wait. Once in place, the first workers arrive without debt, can change employer within the sector, and are covered by social security. Demokratia agrees to cooperate on returns and reintegration. The needs assessment also shows where national workers could be trained.",
+            "fr": "La négociation de l'accord prend six mois, et les employeurs se plaignent de l'attente. Une fois l'accord en place, les premiers travailleurs arrivent sans dette, peuvent changer d'employeur au sein du secteur et sont couverts par la sécurité sociale. Demokratia accepte de coopérer en matière de retour et de réintégration. L'évaluation des besoins montre aussi où les travailleurs nationaux pourraient être formés."
+          },
+          "instrument": {
+            "en": "The Migration for Employment Convention (Revised), 1949 (No. 97), Article 6, on equality of treatment; the Private Employment Agencies Convention, 1997 (No. 181), Article 7; the ILO General Principles and Operational Guidelines for Fair Recruitment (2019), General Principle 7, under which no recruitment fees or related costs should be charged to workers; and the UN Network on Migration Global Guidance on Bilateral Labour Migration Agreements (2022).",
+            "fr": "La convention (nº 97) sur les travailleurs migrants (révisée), 1949, article 6, sur l'égalité de traitement ; la convention (nº 181) sur les agences d'emploi privées, 1997, article 7 ; les Principes généraux et directives opérationnelles de l'OIT concernant le recrutement équitable (2019), principe général 7, selon lequel aucuns frais de recrutement ni coûts connexes ne doivent être facturés aux travailleurs ; et les Orientations mondiales du Réseau des Nations Unies sur les migrations relatives aux accords bilatéraux de migration de main-d'œuvre (2022)."
+          },
+          "practice": {
+            "en": "Agreements that involve the social partners and public employment services tend to be better implemented and monitored. Their weakness is speed: employers turn to faster, less regulated channels if the agreement takes too long.",
+            "fr": "Les accords associant les partenaires sociaux et les services publics de l'emploi sont généralement mieux mis en œuvre et suivis. Leur point faible est la lenteur : les employeurs se tournent vers des voies plus rapides et moins réglementées si l'accord tarde trop."
+          },
+          "effects": {
+            "rights": 2,
+            "market": 2,
+            "cohesion": 1
+          },
+          "mandate": {
+            "gov": 0,
+            "tu": 2,
+            "emp": 1
+          },
+          "sets": [
+            "bla"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: the three provisions of an agreement with Demokratia that your seat would insist on.",
+            "fr": "Pour votre groupe LABMIG : les trois dispositions d'un accord avec Demokratia sur lesquelles votre siège insisterait."
+          }
+        },
+        {
+          "id": "d2b",
+          "label": {
+            "en": "A points-based visa to attract highly skilled professionals, leaving the Demokratia corridor as it is",
+            "fr": "Un visa à points pour attirer des professionnels hautement qualifiés, sans changer le corridor de Demokratia"
+          },
+          "note": {
+            "en": "Answer the brain drain first; the lower-skilled channels stay unregulated for now.",
+            "fr": "Répondre d'abord à la fuite des cerveaux ; les filières moins qualifiées restent non réglementées pour l'instant."
+          },
+          "consequence": {
+            "en": "A few hundred engineers and doctors arrive in the first year, mostly from countries that themselves face shortages. Demokratia protests that its trained nurses are being recruited away. Meanwhile, the agricultural and care sectors continue to recruit through agencies that charge workers fees.",
+            "fr": "Quelques centaines d'ingénieurs et de médecins arrivent la première année, pour la plupart de pays eux-mêmes confrontés à des pénuries. Demokratia proteste contre le recrutement de ses infirmières formées. Pendant ce temps, l'agriculture et les soins continuent de recruter par des agences qui facturent des frais aux travailleurs."
+          },
+          "instrument": {
+            "en": "The ILO Multilateral Framework on Labour Migration (2006) calls for policies that take into account the effects of migration on countries of origin, including skills losses. The WHO Global Code of Practice on the International Recruitment of Health Personnel (2010) addresses recruitment of health workers from countries with shortages.",
+            "fr": "Le Cadre multilatéral de l'OIT pour les migrations de main-d'œuvre (2006) appelle à des politiques qui tiennent compte des effets des migrations sur les pays d'origine, y compris les pertes de compétences. Le Code de pratique mondial de l'OMS pour le recrutement international des personnels de santé (2010) traite du recrutement de personnels de santé dans les pays en situation de pénurie."
+          },
+          "practice": {
+            "en": "Points-based systems can attract talent but compete with richer destinations and rarely solve shortages in lower-wage sectors, where most migrant workers are employed.",
+            "fr": "Les systèmes à points peuvent attirer des talents, mais ils sont en concurrence avec des destinations plus riches et résolvent rarement les pénuries des secteurs à bas salaires, où travaillent la plupart des travailleurs migrants."
+          },
+          "effects": {
+            "rights": 0,
+            "market": 1,
+            "cohesion": 0
+          },
+          "mandate": {
+            "gov": 1,
+            "tu": -1,
+            "emp": 1
+          },
+          "sets": [
+            "points_visa"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: how the policy addresses brain drain without draining skills from Demokratia.",
+            "fr": "Pour votre groupe LABMIG : comment la politique répond à la fuite des cerveaux sans priver Demokratia de ses compétences."
+          }
+        },
+        {
+          "id": "d2c",
+          "label": {
+            "en": "Fast-track temporary permits tied to a single employer, recruited through private agencies",
+            "fr": "Des permis temporaires accélérés, liés à un seul employeur, avec un recrutement par des agences privées"
+          },
+          "note": {
+            "en": "Permits in thirty days for shortage sectors, with no further conditions on recruitment.",
+            "fr": "Des permis en trente jours pour les secteurs en pénurie, sans autre condition sur le recrutement."
+          },
+          "consequence": {
+            "en": "Workers arrive within weeks and employers are satisfied. Within a year, inspectors and unions report workers in debt to agencies, passports held by employers, and workers who cannot leave abusive jobs without losing their permit. Demokratia opens an inquiry and the press runs a series on 'modern slavery in the fields'.",
+            "fr": "Les travailleurs arrivent en quelques semaines et les employeurs sont satisfaits. En moins d'un an, l'inspection et les syndicats signalent des travailleurs endettés auprès des agences, des passeports confisqués par les employeurs, et des travailleurs qui ne peuvent quitter un emploi abusif sans perdre leur permis. Demokratia ouvre une enquête et la presse publie une série sur « l'esclavage moderne dans les champs »."
+          },
+          "instrument": {
+            "en": "The Protocol of 2014 to the Forced Labour Convention, 1930, Article 2(d), requires measures to protect persons, particularly migrant workers, from possibly abusive and fraudulent practices during recruitment. ILO General Principle 7 on fair recruitment provides that no recruitment fees or related costs should be charged to workers.",
+            "fr": "Le protocole de 2014 relatif à la convention sur le travail forcé, 1930, article 2 d), exige des mesures pour protéger les personnes, en particulier les travailleurs migrants, contre d'éventuelles pratiques abusives et frauduleuses au cours du recrutement. Le principe général 7 de l'OIT sur le recrutement équitable prévoit qu'aucuns frais de recrutement ni coûts connexes ne doivent être facturés aux travailleurs."
+          },
+          "practice": {
+            "en": "Permits tied to one employer, combined with recruitment debt, are among the risk factors most often associated with forced labour in migration corridors.",
+            "fr": "Les permis liés à un seul employeur, combinés à l'endettement lié au recrutement, figurent parmi les facteurs de risque les plus souvent associés au travail forcé dans les corridors migratoires."
+          },
+          "effects": {
+            "rights": -2,
+            "market": 2,
+            "cohesion": -1
+          },
+          "mandate": {
+            "gov": 1,
+            "tu": -3,
+            "emp": 2
+          },
+          "sets": [
+            "tied_permits"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: the safeguards a temporary permit scheme would need, and who would monitor them.",
+            "fr": "Pour votre groupe LABMIG : les garanties dont un régime de permis temporaires aurait besoin, et qui en assurerait le suivi."
+          }
+        }
+      ]
+    },
+    "d3": {
+      "number": 3,
+      "title": {
+        "en": "Arrivals from Lavender",
+        "fr": "Les arrivées du Lavande"
+      },
+      "text": {
+        "en": "Fighting in the Kingdom of Lavender has driven tens of thousands across the border, many of them women, children and unaccompanied minors. Asylum decisions take on average eighteen months. Border towns are under pressure, their mayors ask for support, and a far-right group has staged protests outside a reception centre.",
+        "fr": "Les combats au Royaume de Lavande ont poussé des dizaines de milliers de personnes à franchir la frontière, dont de nombreuses femmes, des enfants et des mineurs non accompagnés. Les décisions sur les demandes d'asile prennent en moyenne dix-huit mois. Les villes frontalières sont sous pression, leurs maires demandent du soutien, et un groupe d'extrême droite a manifesté devant un centre d'accueil."
+      },
+      "stake": {
+        "gov": {
+          "en": "The Interior Ministry wants control; the mayors want resources; Parliament wants no new costs.",
+          "fr": "Le ministère de l'Intérieur veut garder le contrôle ; les maires veulent des moyens ; le Parlement ne veut pas de nouvelles dépenses."
+        },
+        "tu": {
+          "en": "Idle asylum seekers end up in undeclared work that undercuts your members. You also have members who were refugees themselves.",
+          "fr": "Les demandeurs d'asile sans emploi finissent dans le travail non déclaré, qui concurrence vos membres. Certains de vos membres ont eux-mêmes été réfugiés."
+        },
+        "emp": {
+          "en": "Among the new arrivals are nurses, technicians and teachers. Your members want to hire them, but not to carry the paperwork.",
+          "fr": "Parmi les nouveaux arrivants figurent des infirmières, des techniciens et des enseignants. Vos membres veulent les embaucher, mais sans porter la charge administrative."
+        }
+      },
+      "variants": [
+        {
+          "flag": "enforcement_only",
+          "text": {
+            "en": "The raids of the past months have hardened the public mood: xenophobic incidents are rising in the border towns.",
+            "fr": "Les contrôles des derniers mois ont durci l'opinion publique : les incidents xénophobes se multiplient dans les villes frontalières."
+          }
+        },
+        {
+          "flag": "tied_permits",
+          "text": {
+            "en": "The trade unions warn that a second group of workers without rights would complete a two-tier labour market.",
+            "fr": "Les syndicats avertissent qu'un second groupe de travailleurs sans droits achèverait de créer un marché du travail à deux vitesses."
+          }
+        },
+        {
+          "flag": "amnesty",
+          "text": {
+            "en": "Mayors report that people left out of the closed regularisation window are now competing with new arrivals for informal work.",
+            "fr": "Les maires signalent que les personnes exclues de la fenêtre de régularisation fermée sont désormais en concurrence avec les nouveaux arrivants pour le travail informel."
+          }
+        }
+      ],
+      "question": {
+        "en": "What access to work do people displaced from Lavender have?",
+        "fr": "Quel accès au travail les personnes déplacées du Lavande ont-elles ?"
+      },
+      "options": [
+        {
+          "id": "d3a",
+          "label": {
+            "en": "Access to the labour market during status determination, with a local integration compact co-steered by the tripartite committee and the mayors",
+            "fr": "Un accès au marché du travail pendant la procédure de détermination du statut, avec un pacte local d'intégration copiloté par le comité tripartite et les maires"
+          },
+          "note": {
+            "en": "Recognition of qualifications, language and skills courses, support to host towns, and an anti-discrimination campaign led with civil society.",
+            "fr": "Reconnaissance des qualifications, cours de langue et de compétences, soutien aux villes d'accueil et campagne contre la discrimination menée avec la société civile."
+          },
+          "requires": [
+            "tripartite_review"
+          ],
+          "lockedNote": {
+            "en": "Unavailable: without the tripartite committee created in the first decision, there is no body that employers, unions and mayors trust to co-steer a compact.",
+            "fr": "Indisponible : sans le comité tripartite créé lors de la première décision, il n'existe aucun organe auquel employeurs, syndicats et maires fassent confiance pour copiloter un pacte."
+          },
+          "consequence": {
+            "en": "Within months, nurses and technicians from Lavender are working in hospitals and workshops in the border towns, paying taxes and contributions. The compact funds language courses open to residents too, which softens local resistance. The protests do not stop, but the mayors now speak in favour of the policy.",
+            "fr": "En quelques mois, des infirmières et des techniciens du Lavande travaillent dans les hôpitaux et les ateliers des villes frontalières, et paient impôts et cotisations. Le pacte finance des cours de langue ouverts aussi aux résidents, ce qui atténue les résistances locales. Les manifestations ne cessent pas, mais les maires défendent désormais la politique."
+          },
+          "instrument": {
+            "en": "The ILO Guiding Principles on the access of refugees and other forcibly displaced persons to the labour market (2016); the Employment and Decent Work for Peace and Resilience Recommendation, 2017 (No. 205), which addresses refugees and their host communities; and the Discrimination (Employment and Occupation) Convention, 1958 (No. 111).",
+            "fr": "Les Principes directeurs de l'OIT sur l'accès des réfugiés et autres personnes déplacées de force au marché du travail (2016) ; la recommandation (nº 205) sur l'emploi et le travail décent pour la paix et la résilience, 2017, qui traite des réfugiés et des communautés d'accueil ; et la convention (nº 111) concernant la discrimination (emploi et profession), 1958."
+          },
+          "practice": {
+            "en": "Early access to work reduces dependence on assistance and informal work, and local approaches that also benefit host communities make integration more durable.",
+            "fr": "Un accès rapide au travail réduit la dépendance à l'assistance et au travail informel, et les approches locales qui profitent aussi aux communautés d'accueil rendent l'intégration plus durable."
+          },
+          "effects": {
+            "rights": 3,
+            "market": 2,
+            "cohesion": 2
+          },
+          "mandate": {
+            "gov": -1,
+            "tu": 2,
+            "emp": 2
+          },
+          "sets": [
+            "compact"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: the role of local authorities and civil society in the policy, even though they have no seat on the Council.",
+            "fr": "Pour votre groupe LABMIG : le rôle des autorités locales et de la société civile dans la politique, même si elles ne siègent pas au Conseil."
+          }
+        },
+        {
+          "id": "d3b",
+          "label": {
+            "en": "A separate humanitarian track: shelter and assistance, but no right to work until refugee status is recognized",
+            "fr": "Une filière humanitaire distincte : hébergement et assistance, mais pas de droit au travail avant la reconnaissance du statut de réfugié"
+          },
+          "note": {
+            "en": "Keep asylum and labour migration apart, as the Interior Ministry asks.",
+            "fr": "Séparer l'asile et la migration de main-d'œuvre, comme le demande le ministère de l'Intérieur."
+          },
+          "consequence": {
+            "en": "Reception centres fill up and assistance costs rise. After a few months, many people start working informally around the border towns, for very low pay. Their qualifications go unused, and residents see a population that 'does not work'.",
+            "fr": "Les centres d'accueil se remplissent et les coûts d'assistance augmentent. Au bout de quelques mois, beaucoup commencent à travailler de manière informelle autour des villes frontalières, pour des salaires très bas. Leurs qualifications restent inutilisées, et les résidents voient une population qui « ne travaille pas »."
+          },
+          "instrument": {
+            "en": "The ILO Guiding Principles on the access of refugees and other forcibly displaced persons to the labour market (2016) encourage access to labour markets, and the course examines the costs of long waiting periods without work.",
+            "fr": "Les Principes directeurs de l'OIT sur l'accès des réfugiés et autres personnes déplacées de force au marché du travail (2016) encouragent l'accès au marché du travail, et le cours examine le coût des longues périodes d'attente sans travail."
+          },
+          "practice": {
+            "en": "Long periods without the right to work are associated with skills loss, informal work and poorer long-term employment outcomes.",
+            "fr": "Les longues périodes sans droit au travail sont associées à une perte de compétences, au travail informel et à de moins bons résultats d'emploi à long terme."
+          },
+          "effects": {
+            "rights": -1,
+            "market": -1,
+            "cohesion": -1
+          },
+          "mandate": {
+            "gov": 1,
+            "tu": 0,
+            "emp": -1
+          },
+          "sets": [
+            "no_work"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: the cost of waiting, and who bears it.",
+            "fr": "Pour votre groupe LABMIG : le coût de l'attente, et qui le supporte."
+          }
+        },
+        {
+          "id": "d3c",
+          "label": {
+            "en": "Temporary protection with work permits only in shortage sectors chosen by employers",
+            "fr": "Une protection temporaire avec des permis de travail limités aux secteurs en pénurie choisis par les employeurs"
+          },
+          "note": {
+            "en": "Put people to work where the economy needs them, quickly and cheaply.",
+            "fr": "Mettre les personnes au travail là où l'économie en a besoin, rapidement et à moindre coût."
+          },
+          "consequence": {
+            "en": "Thousands start work in agriculture and food processing. Nurses and teachers end up picking fruit, women with young children cannot take the jobs on offer, and unions report wages below those of nationals in the same jobs.",
+            "fr": "Des milliers de personnes commencent à travailler dans l'agriculture et l'agroalimentaire. Des infirmières et des enseignants se retrouvent à cueillir des fruits, les femmes avec de jeunes enfants ne peuvent pas accepter les emplois proposés, et les syndicats signalent des salaires inférieurs à ceux des nationaux pour les mêmes emplois."
+          },
+          "instrument": {
+            "en": "Convention No. 111 on non-discrimination in employment and occupation, and the ILO Guiding Principles on the access of refugees and other forcibly displaced persons to the labour market (2016), which call for equal treatment in the labour market.",
+            "fr": "La convention nº 111 sur la non-discrimination dans l'emploi et la profession, et les Principes directeurs de l'OIT sur l'accès des réfugiés et autres personnes déplacées de force au marché du travail (2016), qui appellent à l'égalité de traitement sur le marché du travail."
+          },
+          "practice": {
+            "en": "Sector-restricted permits can open a door quickly but tend to waste skills and to segment the labour market, especially for women.",
+            "fr": "Les permis limités à certains secteurs peuvent ouvrir une porte rapidement, mais ils tendent à gaspiller les compétences et à segmenter le marché du travail, en particulier pour les femmes."
+          },
+          "effects": {
+            "rights": 0,
+            "market": 2,
+            "cohesion": 0
+          },
+          "mandate": {
+            "gov": 1,
+            "tu": -1,
+            "emp": 2
+          },
+          "sets": [
+            "sector_only"
+          ],
+          "takeaway": {
+            "en": "For your LABMIG group: how to match displaced workers' skills to jobs, and how to protect equal treatment.",
+            "fr": "Pour votre groupe LABMIG : comment faire correspondre les compétences des travailleurs déplacés aux emplois, et comment garantir l'égalité de traitement."
+          }
+        }
+      ]
+    }
+  },
+  "endings": [
+    {
+      "id": "favourable",
+      "rule": {
+        "rights": [
+          60,
+          100
+        ],
+        "market": [
+          55,
+          100
+        ],
+        "cohesion": [
+          50,
+          100
+        ]
+      },
+      "title": {
+        "en": "A favourable opinion",
+        "fr": "Un avis favorable"
+      },
+      "outcome": {
+        "en": "The Economic and Social Council adopts a single opinion supporting the policy, with workers, employers and government all on record. Parliament passes it with a comfortable majority, and the Council asks to monitor its implementation.",
+        "fr": "Le Conseil économique et social adopte un avis unique en faveur de la politique, avec l'appui consigné des travailleurs, des employeurs et du gouvernement. Le Parlement l'adopte à une large majorité, et le Conseil demande à en suivre la mise en œuvre."
+      }
+    },
+    {
+      "id": "reservations",
+      "rule": {
+        "avg": [
+          50,
+          100
+        ]
+      },
+      "title": {
+        "en": "A favourable opinion with reservations",
+        "fr": "Un avis favorable assorti de réserves"
+      },
+      "outcome": {
+        "en": "The Council supports the policy but attaches reservations on the points where one constituency could not follow. Parliament passes it, and the reservations become the agenda for the first review.",
+        "fr": "Le Conseil soutient la politique, mais l'assortit de réserves sur les points où l'un des groupes n'a pas pu suivre. Le Parlement l'adopte, et les réserves deviennent l'ordre du jour du premier réexamen."
+      }
+    },
+    {
+      "id": "unfavourable",
+      "rule": {
+        "rights": [
+          0,
+          34
+        ]
+      },
+      "title": {
+        "en": "An unfavourable opinion",
+        "fr": "Un avis défavorable"
+      },
+      "outcome": {
+        "en": "The Council gives an unfavourable opinion, citing rights concerns and the risk to social cohesion. The policy goes to Parliament weakened, and a legal challenge is already being prepared.",
+        "fr": "Le Conseil rend un avis défavorable, invoquant des préoccupations relatives aux droits et un risque pour la cohésion sociale. La politique arrive affaiblie au Parlement, et un recours juridique est déjà en préparation."
+      }
+    },
+    {
+      "id": "divided",
+      "rule": {},
+      "title": {
+        "en": "A divided Council",
+        "fr": "Un Conseil divisé"
+      },
+      "outcome": {
+        "en": "The Council cannot agree on a single opinion and transmits three separate positions. The government passes its text with a narrow majority, but implementation starts without the support of one of the social partners.",
+        "fr": "Le Conseil ne parvient pas à un avis unique et transmet trois positions distinctes. Le gouvernement fait adopter son texte à une courte majorité, mais la mise en œuvre commence sans le soutien de l'un des partenaires sociaux."
+      }
+    }
+  ],
+  "verdicts": {
+    "gov": [
+      {
+        "min": 55,
+        "t": {
+          "en": "Your minister calls you in to thank you: the policy is defensible, and the coalition holds.",
+          "fr": "Votre ministre vous convoque pour vous remercier : la politique est défendable, et la coalition tient."
+        }
+      },
+      {
+        "min": 40,
+        "t": {
+          "en": "Your minister backs the text in public, and asks in private how you will sell it to the party.",
+          "fr": "Votre ministre soutient le texte en public, et vous demande en privé comment vous comptez le défendre auprès du parti."
+        }
+      },
+      {
+        "min": 0,
+        "t": {
+          "en": "Backbenchers threaten to vote against. Your minister is looking for someone to blame.",
+          "fr": "Des députés de la majorité menacent de voter contre. Votre ministre cherche un responsable."
+        }
+      }
+    ],
+    "tu": [
+      {
+        "min": 55,
+        "t": {
+          "en": "Your confederation stands behind you, and migrant workers start joining the union.",
+          "fr": "Votre confédération vous soutient, et des travailleurs migrants commencent à adhérer au syndicat."
+        }
+      },
+      {
+        "min": 40,
+        "t": {
+          "en": "Your executive accepts the outcome, but some federations say you conceded too much.",
+          "fr": "Votre bureau accepte le résultat, mais certaines fédérations estiment que vous avez trop cédé."
+        }
+      },
+      {
+        "min": 0,
+        "t": {
+          "en": "Your federations walk out of the meeting: they feel the policy divides workers.",
+          "fr": "Vos fédérations quittent la réunion : elles estiment que la politique divise les travailleurs."
+        }
+      }
+    ],
+    "emp": [
+      {
+        "min": 55,
+        "t": {
+          "en": "Your board backs you: members have clear, legal channels and fair competition.",
+          "fr": "Votre conseil d'administration vous soutient : les membres disposent de voies légales claires et d'une concurrence loyale."
+        }
+      },
+      {
+        "min": 40,
+        "t": {
+          "en": "Your board accepts the outcome, but members in agriculture and care say it is too slow.",
+          "fr": "Votre conseil accepte le résultat, mais les membres de l'agriculture et des soins le jugent trop lent."
+        }
+      },
+      {
+        "min": 0,
+        "t": {
+          "en": "Several sector associations announce they will lobby Parliament directly, without you.",
+          "fr": "Plusieurs associations sectorielles annoncent qu'elles feront pression directement sur le Parlement, sans vous."
+        }
+      }
+    ]
+  },
+  "notes": [
+    {
+      "flag": "tripartite_review",
+      "t": {
+        "en": "The tripartite committee you created for regularisation became the backbone of the policy, and opened the local integration compact.",
+        "fr": "Le comité tripartite créé pour la régularisation est devenu la colonne vertébrale de la politique, et a rendu possible le pacte local d'intégration."
+      }
+    },
+    {
+      "flag": "amnesty",
+      "t": {
+        "en": "The one-off window left the most exploited workers out, and irregularity grew back.",
+        "fr": "La fenêtre unique a laissé de côté les travailleurs les plus exploités, et l'irrégularité est revenue."
+      }
+    },
+    {
+      "flag": "enforcement_only",
+      "t": {
+        "en": "Enforcement without regularisation silenced abused workers and strained relations with Demokratia.",
+        "fr": "Des contrôles sans régularisation ont réduit au silence les travailleurs victimes d'abus et tendu les relations avec Demokratia."
+      }
+    },
+    {
+      "flag": "bla",
+      "t": {
+        "en": "The agreement with Demokratia made recruitment fair and gave the country of origin a stake in the policy.",
+        "fr": "L'accord avec Demokratia a rendu le recrutement équitable et a associé le pays d'origine à la politique."
+      }
+    },
+    {
+      "flag": "points_visa",
+      "t": {
+        "en": "The points-based visa attracted some talent but left lower-wage sectors unregulated.",
+        "fr": "Le visa à points a attiré quelques talents, mais a laissé les secteurs à bas salaires sans réglementation."
+      }
+    },
+    {
+      "flag": "tied_permits",
+      "t": {
+        "en": "Permits tied to one employer met shortages fast but created the conditions for forced labour.",
+        "fr": "Les permis liés à un seul employeur ont répondu vite aux pénuries, mais ont créé les conditions du travail forcé."
+      }
+    },
+    {
+      "flag": "compact",
+      "t": {
+        "en": "The local compact turned displaced people into workers and taxpayers, with the mayors on board.",
+        "fr": "Le pacte local a fait des personnes déplacées des travailleurs et des contribuables, avec le soutien des maires."
+      }
+    },
+    {
+      "flag": "no_work",
+      "t": {
+        "en": "Waiting without the right to work wasted skills and pushed people into informal work.",
+        "fr": "L'attente sans droit au travail a gaspillé des compétences et poussé des personnes vers le travail informel."
+      }
+    },
+    {
+      "flag": "sector_only",
+      "t": {
+        "en": "Sector-only permits opened a door but wasted skills and left many women out.",
+        "fr": "Les permis limités à certains secteurs ont ouvert une porte, mais ont gaspillé des compétences et exclu de nombreuses femmes."
+      }
+    }
+  ],
+  "debrief": [
+    {
+      "en": "Which decision was hardest from your seat, and would it have been easier from another one?",
+      "fr": "Quelle décision a été la plus difficile depuis votre siège, et l'aurait-elle été moins depuis un autre ?"
+    },
+    {
+      "en": "Where did the interests of government, workers and employers meet? Where could they not?",
+      "fr": "Où les intérêts du gouvernement, des travailleurs et des employeurs se sont-ils rejoints ? Où n'ont-ils pas pu se rejoindre ?"
+    },
+    {
+      "en": "Local authorities and civil society have no seat on the Economic and Social Council. How will your group make sure their voice is heard in Turin?",
+      "fr": "Les autorités locales et la société civile ne siègent pas au Conseil économique et social. Comment votre groupe veillera-t-il à ce que leur voix soit entendue à Turin ?"
+    },
+    {
+      "en": "What would Demokratia say about the policy you built?",
+      "fr": "Que dirait Demokratia de la politique que vous avez construite ?"
+    }
+  ],
+  "facilitation": {
+    "en": "Ask participants to play LABMIG Prep in Week 3, from the seat closest to their own institution and then from a second seat, and to bring their copied takeaways to Turin. On the Monday of the Turin week, use debrief questions 1 and 2 when groups receive their LABMIG roles; return to question 3 before the Economic and Social Council hearings on Thursday.",
+    "fr": "Demandez aux participants de jouer à LABMIG Prép pendant la semaine 3, d'abord depuis le siège le plus proche de leur institution, puis depuis un second siège, et d'apporter leurs enseignements copiés à Turin. Le lundi de la semaine à Turin, utilisez les questions 1 et 2 du débriefing au moment où les groupes reçoivent leurs rôles LABMIG ; revenez à la question 3 avant les auditions du Conseil économique et social le jeudi."
+  },
+  "validation": [
+    {
+      "en": "Convention No. 143, Article 9(1) and 9(4): readings as paraphrased.",
+      "fr": "Convention nº 143, article 9, paragraphes 1 et 4 : lectures telles que paraphrasées."
+    },
+    {
+      "en": "Convention No. 81, Article 3: reading as paraphrased, and the framing of labour inspection and immigration enforcement.",
+      "fr": "Convention nº 81, article 3 : lecture telle que paraphrasée, et présentation de la relation entre inspection du travail et contrôle de l'immigration."
+    },
+    {
+      "en": "Convention No. 97, Article 6; Convention No. 181, Article 7; General Principle 7 of the ILO fair recruitment guidance; the Global Guidance on BLMAs (2022).",
+      "fr": "Convention nº 97, article 6 ; convention nº 181, article 7 ; principe général 7 des orientations de l'OIT sur le recrutement équitable ; Orientations mondiales relatives aux accords bilatéraux de migration de main-d'œuvre (2022)."
+    },
+    {
+      "en": "Protocol of 2014 to the Forced Labour Convention, Article 2(d).",
+      "fr": "Protocole de 2014 relatif à la convention sur le travail forcé, article 2 d)."
+    },
+    {
+      "en": "Reference to the WHO Global Code of Practice (2010) in Decision 2: confirm it fits the course.",
+      "fr": "Référence au Code de pratique mondial de l'OMS (2010) dans la décision 2 : confirmer sa pertinence pour le cours."
+    },
+    {
+      "en": "ILO Guiding Principles on refugees' access to the labour market (2016) and Recommendation No. 205: readings as paraphrased.",
+      "fr": "Principes directeurs de l'OIT sur l'accès des réfugiés au marché du travail (2016) et recommandation nº 205 : lectures telles que paraphrasées."
+    },
+    {
+      "en": "Illustrative figures (400,000 workers in an irregular situation, eighteen-month asylum procedures) are fictional Republika data, consistent with the LABMIG briefs.",
+      "fr": "Les chiffres indicatifs (400 000 travailleurs en situation irrégulière, procédures d'asile de dix-huit mois) sont des données fictives de Republika, cohérentes avec les dossiers LABMIG."
+    },
+    {
+      "en": "French text: review by a French-speaking ILO colleague for institutional terminology.",
+      "fr": "Texte français : relecture par un collègue francophone de l'OIT pour la terminologie institutionnelle."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LABMIG Prep · Labour Migration Academy</title>
+<meta name="description" content="LABMIG Prep: a bilingual three decision simulation for the ITCILO Labour Migration Academy.">
+<meta name="theme-color" content="#1F2F48">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="preload" href="assets/fonts/noto-sans-wdth.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="sim-top"><div class="wrap"><a class="back" id="back" href="index.html#labmig">←</a><span class="t" id="ttl">LABMIG Prep</span><div class="lang" role="group" id="langGroup" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button><button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button></div><button type="button" class="ctrl" id="restart"></button></div></header>
+<div class="zebra" aria-hidden="true"></div>
+<div class="meters" id="meters" hidden><div class="wrap"><div class="prog"><span id="progText"></span><span id="seatText"></span></div><div class="mrow" id="mrow"></div></div></div>
+<main class="sim" id="app" aria-live="polite"></main>
+<script src="assets/sim.js" defer></script>
+</body>
+</html>
