@@ -86,7 +86,7 @@ function home(){
   var f=T('home.facts'),ph=T('home.phases');
   var hero=S.P.settings.heroImage;
   return '<section class="hero" aria-labelledby="h1"><div class="hero-img" role="img" aria-label="'+esc(T('home.illustration'))+'" style="background-image:url('+esc(hero)+')"></div><div class="wrap"><div class="kicker">'+RT('home.kicker')+'</div><h1 id="h1">'+RT('home.title')+' <em>'+RT('home.titleEm')+'</em></h1><p class="lead">'+RT('home.lead')+'</p><div class="btns"><a class="btn light" href="#programme">'+RT('home.cta1')+'</a><a class="btn ghost-light" href="#labmig">'+RT('home.cta2')+'</a></div></div></section>'+
-  '<div class="wrap">'+boardHTML()+(S.P.settings.showPlaceholders?'<div class="draft" role="note">'+RT('home.draft')+'</div>':'')+'</div>'+
+  '<div class="wrap">'+boardHTML()+electivesCall(true)+(S.P.settings.showPlaceholders?'<div class="draft" role="note">'+RT('home.draft')+'</div>':'')+'</div>'+
   '<section class="section"><div class="wrap"><div class="sec-head"><div class="kicker">'+RT('home.factsTitle')+'</div></div><div class="grid g4">'+f.map(function(x){return '<div class="card fact"><strong>'+R(x.v)+'</strong>'+R(x.l)+'</div>'}).join('')+'</div></div></section>'+
   '<section class="section alt"><div class="wrap"><div class="sec-head"><div class="kicker">'+RT('ui.week')+' 1 \u2192 5</div><h2>'+RT('home.phasesTitle')+'</h2></div><div class="grid g3">'+['online1','turin','online2'].map(function(k){return '<div class="card phase-card'+(k==='turin'?' turin':'')+'"><div class="stripe"></div><span class="tag'+(k==='turin'?' turin':'')+'">'+R(ph[k].w)+'</span><h3 style="margin-top:10px">'+R(ph[k].t)+'</h3><p>'+R(ph[k].d)+'</p></div>'}).join('')+'</div></div></section>';
 }
@@ -145,7 +145,7 @@ function electives(){
   var card=function(id,kind,slot){var on=kind==='online'?st.online.indexOf(id)>-1:st.f2f[slot]===id;
     return '<div class="el'+(on?' on':'')+'"><h4>'+RT('electives.'+id+'.t')+'</h4><p>'+RT('electives.'+id+'.d')+'</p>'+(slot?'<span class="tag turin">'+RT('electives.slot')+' '+slot+' · '+RT('electives.slot'+slot)+'</span>':'')+'<button class="btn small'+(on?'':' ghost')+'" data-el="'+id+'" data-kind="'+kind+'"'+(slot?' data-slot="'+slot+'"':'')+' aria-pressed="'+on+'">'+(on?RT('electives.picked')+' \u2713':RT('electives.pick'))+'</button></div>'};
   var pathItems=st.online.map(function(id){return '<li>'+RT('electives.'+id+'.t')+' <span class="tag">'+RT('ui.online')+'</span></li>'}).concat(['A','B'].filter(function(s){return st.f2f[s]}).map(function(s){return '<li>'+RT('electives.'+st.f2f[s]+'.t')+' <span class="tag turin">'+RT('electives.slot')+' '+s+'</span></li>'}));
-  return '<section class="section"><div class="wrap"><div class="sec-head"><div class="kicker">'+RT('electives.kicker')+'</div><h2>'+RT('electives.title')+'</h2><p class="lead">'+RT('electives.lead')+'</p></div>'+
+  return '<section class="section"><div class="wrap"><div class="sec-head"><div class="kicker">'+RT('electives.kicker')+'</div><h2>'+RT('electives.title')+'</h2><p class="lead">'+RT('electives.lead')+'</p></div>'+electivesCall(false)+
   '<h3>'+RT('electives.tracks')+'</h3><p class="muted">'+RT('electives.tracksLead')+'</p><div class="tracks">'+E.tracks.map(function(tr){return '<div class="track"><h4>'+RT('electives.'+tr.id+'.t')+'</h4><p>'+RT('electives.'+tr.id+'.d')+'</p><button class="btn small light" data-track="'+tr.id+'">'+RT('electives.useTrack')+'</button></div>'}).join('')+'</div>'+
   '<div class="el-layout"><div><div class="el-group"><h3>'+RT('electives.online')+' <span class="tag">'+count(nOn,E.pick.online)+'</span></h3><div class="el-list">'+E.online.map(function(id){return card(id,'online')}).join('')+'</div></div>'+
   '<div class="el-group"><h3>'+RT('electives.f2f')+' <span class="tag turin">'+count(nF,E.pick.f2f)+'</span></h3><div class="el-list">'+E.f2f.map(function(x){return card(x.id,'f2f',x.slot)}).join('')+'</div></div></div>'+
@@ -159,6 +159,38 @@ function toggleElective(id,kind,slot){
   store.set('electives',st);
 }
 function useTrack(tid){var tr=S.P.electives.tracks.filter(function(x){return x.id===tid})[0];var st=elState();st.online=tr.online.slice(0,S.P.electives.pick.online);store.set('electives',st);S.elMsg=''}
+
+
+/* Elective registration on the eCampus: "final call" panel with a departures board countdown.
+   settings.electivesUrl: eCampus page where participants register their electives.
+   settings.electivesDeadline: Turin clock time "YYYY-MM-DDTHH:MM" (end of Week 2). */
+function elDeadline(){var d=S.P.settings.electivesDeadline||'';if(!/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(d))return null;return new Date(d+':00'+turinOffset(d.slice(0,10)))}
+function callState(){var dl=elDeadline();if(!dl)return {st:'tbc'};var ms=dl.getTime()-Date.now();if(ms<=0)return {st:'closed'};var s=Math.floor(ms/1000);return {st:ms<72*3600*1000?'final':'open',d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60}}
+function pad2(n){return (n<10?'0':'')+n}
+function cdHTML(c){var C=function(k){return esc(T('electives.call.'+k))};
+  var v=c.st==='tbc'?['--','--','--','--']:c.st==='closed'?['00','00','00','00']:[c.d>99?String(c.d):pad2(c.d),pad2(c.h),pad2(c.m),pad2(c.s)];
+  var u=function(val,l){return '<div class="cd-u"><span class="flaps">'+val.split('').map(function(x){return '<span class="flap">'+x+'</span>'}).join('')+'</span><small>'+l+'</small></div>'};
+  return u(v[0],C('days'))+'<span class="cd-sep" aria-hidden="true">:</span>'+u(v[1],C('hours'))+'<span class="cd-sep" aria-hidden="true">:</span>'+u(v[2],C('min'))+'<span class="cd-sep cd-s" aria-hidden="true">:</span><span class="cd-s">'+u(v[3],C('sec'))+'</span>'}
+function cdLabel(c){var C=function(k){return T('electives.call.'+k)};if(c.st==='tbc')return C('tbc').replace(/[\[\]]/g,'');if(c.st==='closed')return C('closed');return c.d+' '+C('days')+', '+c.h+' '+C('hours')+', '+c.m+' '+C('min')}
+function electivesCall(compact){
+  var C=function(k){return RT('electives.call.'+k)},url=S.P.settings.electivesUrl,dl=elDeadline(),c=callState(),loc=S.lang==='fr'?'fr-FR':'en-GB';
+  var when='';
+  if(dl){try{var dOpt={weekday:'long',day:'numeric',month:'long',year:'numeric'},tOpt={hour:'2-digit',minute:'2-digit'};
+    var turin=new Intl.DateTimeFormat(loc,Object.assign({timeZone:'Europe/Rome'},dOpt)).format(dl)+', '+new Intl.DateTimeFormat(loc,Object.assign({timeZone:'Europe/Rome'},tOpt)).format(dl);
+    var mine=new Intl.DateTimeFormat(loc,dOpt).format(dl)+', '+new Intl.DateTimeFormat(loc,tOpt).format(dl);
+    when=(c.st==='closed'?(S.lang==='fr'?C('closedOn')+' ':C('closedOn')+': '):C('closes')+(S.lang==='fr'?'\u00A0: ':': '))+'<strong>'+esc(turin)+'</strong> ('+C('tz')+')'+(mine!==turin?'<br><span class="call-local">'+C('yourTime')+(S.lang==='fr'?'\u00A0: ':': ')+esc(mine)+'</span>':'')}catch(e){}}
+  else when=C('tbc');
+  var btn=url?'<a class="btn light" href="'+esc(url)+'" target="_blank" rel="noopener">'+(c.st==='closed'?C('ctaClosed'):C('cta'))+' \u2197</a>':'<span class="btn light disabled" aria-disabled="true">'+C('cta')+' \u2197</span> '+R(T('electives.call.ctaPh'));
+  return '<section class="call '+c.st+(compact?' compact':'')+'" data-call aria-labelledby="call-h'+(compact?'c':'')+'">'+
+    '<div class="call-txt"><div class="call-top"><span class="kicker">'+C('kicker')+'</span><span class="call-st" data-call-st>'+C(c.st==='tbc'?'soon':c.st)+'</span></div>'+
+    '<h3 id="call-h'+(compact?'c':'')+'">'+C('title')+'</h3><p>'+(c.st==='closed'?C('closedLead'):compact?C('leadCompact'):C('lead'))+'</p><p class="call-when">'+when+'</p>'+
+    '<div class="call-btns">'+btn+(compact?' <a class="btn ghost light-ghost" href="#electives">'+C('plan')+'</a>':'')+'</div></div>'+
+    '<div class="cd" data-cd role="timer" aria-live="off" aria-label="'+esc(cdLabel(c))+'">'+cdHTML(c)+'</div></section>';
+}
+function tickCall(){var els=document.querySelectorAll('[data-call]');if(!els.length)return;var c=callState();
+  els.forEach(function(el){var cd=el.querySelector('[data-cd]');if(!cd)return;cd.innerHTML=cdHTML(c);cd.setAttribute('aria-label',cdLabel(c));
+    if(!el.classList.contains(c.st)){render()}})}
+setInterval(tickCall,1000);
 
 /* LABMIG */
 function labmig(){

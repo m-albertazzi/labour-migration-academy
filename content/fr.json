@@ -370,6 +370,30 @@
   "trC": {
    "t": "[Nom du parcours C]",
    "d": "[Thème à confirmer]"
+  },
+  "call": {
+   "kicker": "Inscription aux cours optionnels",
+   "title": "Inscrivez-vous à vos cours optionnels sur l’eCampus",
+   "lead": "Préparez vos choix sur la page des cours optionnels. Votre inscription n’est prise en compte qu’une fois validée sur l’eCampus, avant la fin de la semaine 2.",
+   "leadCompact": "Les inscriptions aux cours optionnels se terminent à la fin de la semaine 2. Préparez vos choix sur la page des cours optionnels, puis validez-les sur l’eCampus.",
+   "cta": "S’inscrire sur l’eCampus",
+   "ctaClosed": "Voir mon inscription sur l’eCampus",
+   "ctaPh": "[lien eCampus vers la page d’inscription aux cours optionnels]",
+   "plan": "Préparer mes choix",
+   "closes": "Clôture",
+   "tz": "heure de Turin",
+   "yourTime": "Votre heure",
+   "tbc": "Clôture à la fin de la semaine 2 [date et heure exactes à confirmer]",
+   "days": "jours",
+   "hours": "heures",
+   "min": "min",
+   "sec": "s",
+   "open": "Inscriptions ouvertes",
+   "final": "Dernier appel",
+   "closed": "Inscriptions closes",
+   "soon": "Fin de la semaine 2",
+   "closedLead": "Les inscriptions sont closes. Contactez l’équipe du cours si vous n’avez pas pu vous inscrire.",
+   "closedOn": "Clôturé le"
   }
  },
  "labmig": {

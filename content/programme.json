@@ -1,91 +1,418 @@
 {
-  "_note": "Structure only. Titles and descriptions live in en.json and fr.json under items.<id>. d = 2027 date (YYYY-MM-DD) or null while to be confirmed; s/e = start and end, Turin time.",
-  "settings": {
-    "edition": "2027",
-    "activityCode": "",
-    "zoomUrl": "",
-    "feedbackUrl": "",
-    "ecampusUrl": "",
-    "heroImage": "assets/hero-lma.jpg",
-    "showPlaceholders": true,
-    "certificateThreshold": null
+ "_note": "Structure only. Titles and descriptions live in en.json and fr.json under items.<id>. d = 2027 date (YYYY-MM-DD) or null while to be confirmed; s/e = start and end, Turin time.",
+ "settings": {
+  "edition": "2027",
+  "activityCode": "",
+  "zoomUrl": "",
+  "feedbackUrl": "",
+  "ecampusUrl": "",
+  "electivesUrl": "",
+  "electivesDeadline": "",
+  "heroImage": "assets/hero-lma.jpg",
+  "showPlaceholders": true,
+  "certificateThreshold": null
+ },
+ "phases": [
+  {
+   "id": "online1",
+   "kind": "online",
+   "weeks": [
+    1,
+    2,
+    3
+   ]
   },
-  "phases": [
-    {"id": "online1", "kind": "online", "weeks": [1, 2, 3]},
-    {"id": "turin", "kind": "residential", "weeks": [4]},
-    {"id": "online2", "kind": "online", "weeks": [5]}
-  ],
-  "weeks": [
-    {"n": 1, "phase": "online1", "dates": null},
-    {"n": 2, "phase": "online1", "dates": null},
-    {"n": 3, "phase": "online1", "dates": null},
-    {"n": 4, "phase": "turin", "dates": null},
-    {"n": 5, "phase": "online2", "dates": null}
-  ],
-  "items": [
-    {"id": "w1a", "week": 1, "day": "tue", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "w1b", "week": 1, "day": "thu", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "p1a", "week": 1, "type": "pill"},
-    {"id": "p1b", "week": 1, "type": "pill"},
-    {"id": "fq1", "week": 1, "type": "forumquiz"},
-
-    {"id": "w2a", "week": 2, "day": "tue", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "w2b", "week": 2, "day": "thu", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "p2a", "week": 2, "type": "pill"},
-    {"id": "p2b", "week": 2, "type": "pill"},
-    {"id": "fq2", "week": 2, "type": "forumquiz"},
-
-    {"id": "w3a", "week": 3, "day": "tue", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "w3b", "week": 3, "day": "thu", "d": null, "s": "10:00", "e": "11:30", "type": "webinar"},
-    {"id": "p3a", "week": 3, "type": "pill"},
-    {"id": "p3b", "week": 3, "type": "pill"},
-    {"id": "fq3", "week": 3, "type": "forumquiz"},
-
-    {"id": "t1a", "week": 4, "day": "mon", "d": null, "s": "09:00", "e": "10:30", "type": "plenary"},
-    {"id": "t1b", "week": 4, "day": "mon", "d": null, "s": "11:00", "e": "13:00", "type": "plenary"},
-    {"id": "t1c", "week": 4, "day": "mon", "d": null, "s": "14:30", "e": "17:00", "type": "plenary"},
-    {"id": "t2a", "week": 4, "day": "tue", "d": null, "s": "09:00", "e": "10:30", "type": "labmig"},
-    {"id": "t2b", "week": 4, "day": "tue", "d": null, "s": "11:00", "e": "13:00", "type": "f2f", "slot": "A"},
-    {"id": "t2c", "week": 4, "day": "tue", "d": null, "s": "14:30", "e": "17:00", "type": "plenary"},
-    {"id": "t3a", "week": 4, "day": "wed", "d": null, "s": "09:00", "e": "10:30", "type": "labmig"},
-    {"id": "t3b", "week": 4, "day": "wed", "d": null, "s": "11:00", "e": "13:00", "type": "f2f", "slot": "B"},
-    {"id": "t3c", "week": 4, "day": "wed", "d": null, "s": "14:00", "e": "19:00", "type": "visit"},
-    {"id": "t4a", "week": 4, "day": "thu", "d": null, "s": "09:00", "e": "10:30", "type": "labmig"},
-    {"id": "t4b", "week": 4, "day": "thu", "d": null, "s": "11:00", "e": "13:00", "type": "fair"},
-    {"id": "t4c", "week": 4, "day": "thu", "d": null, "s": "14:30", "e": "17:00", "type": "plenary"},
-    {"id": "t5a", "week": 4, "day": "fri", "d": null, "s": "09:00", "e": "10:30", "type": "labmig"},
-    {"id": "t5b", "week": 4, "day": "fri", "d": null, "s": "11:00", "e": "13:00", "type": "vote"},
-
-    {"id": "p5a", "week": 5, "type": "pill"},
-    {"id": "p5b", "week": 5, "type": "pill"},
-    {"id": "fq5", "week": 5, "type": "forumquiz"},
-    {"id": "ess", "week": 5, "type": "essay"}
-  ],
-  "electives": {
-    "online": ["on1", "on2", "on3", "on4", "on5", "on6", "on7", "on8"],
-    "f2f": [
-      {"id": "f2f1", "slot": "A"}, {"id": "f2f2", "slot": "A"}, {"id": "f2f3", "slot": "A"},
-      {"id": "f2f4", "slot": "B"}, {"id": "f2f5", "slot": "B"}, {"id": "f2f6", "slot": "B"}
-    ],
-    "tracks": [
-      {"id": "trA", "online": ["on1", "on2", "on3"]},
-      {"id": "trB", "online": ["on4", "on5", "on6"]},
-      {"id": "trC", "online": ["on7", "on8", "on3"]}
-    ],
-    "pick": {"online": 2, "f2f": 2}
+  {
+   "id": "turin",
+   "kind": "residential",
+   "weeks": [
+    4
+   ]
   },
-  "assessment": [
-    {"id": "quiz", "n": 4, "pts": 10},
-    {"id": "f2f", "n": 2, "pts": 20},
-    {"id": "online", "n": 2, "pts": 10},
-    {"id": "group", "n": 1, "pts": 40},
-    {"id": "essay", "n": 1, "pts": 60}
-  ],
-  "cohort": {
-    "_note": "Aggregate tallies only. Key: ISO 3166 alpha-2 country code. Never one record per person.",
-    "countries": {},
-    "gender": {},
-    "types": {},
-    "intlOrgs": 0
+  {
+   "id": "online2",
+   "kind": "online",
+   "weeks": [
+    5
+   ]
   }
+ ],
+ "weeks": [
+  {
+   "n": 1,
+   "phase": "online1",
+   "dates": null
+  },
+  {
+   "n": 2,
+   "phase": "online1",
+   "dates": null
+  },
+  {
+   "n": 3,
+   "phase": "online1",
+   "dates": null
+  },
+  {
+   "n": 4,
+   "phase": "turin",
+   "dates": null
+  },
+  {
+   "n": 5,
+   "phase": "online2",
+   "dates": null
+  }
+ ],
+ "items": [
+  {
+   "id": "w1a",
+   "week": 1,
+   "day": "tue",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "w1b",
+   "week": 1,
+   "day": "thu",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "p1a",
+   "week": 1,
+   "type": "pill"
+  },
+  {
+   "id": "p1b",
+   "week": 1,
+   "type": "pill"
+  },
+  {
+   "id": "fq1",
+   "week": 1,
+   "type": "forumquiz"
+  },
+  {
+   "id": "w2a",
+   "week": 2,
+   "day": "tue",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "w2b",
+   "week": 2,
+   "day": "thu",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "p2a",
+   "week": 2,
+   "type": "pill"
+  },
+  {
+   "id": "p2b",
+   "week": 2,
+   "type": "pill"
+  },
+  {
+   "id": "fq2",
+   "week": 2,
+   "type": "forumquiz"
+  },
+  {
+   "id": "w3a",
+   "week": 3,
+   "day": "tue",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "w3b",
+   "week": 3,
+   "day": "thu",
+   "d": null,
+   "s": "10:00",
+   "e": "11:30",
+   "type": "webinar"
+  },
+  {
+   "id": "p3a",
+   "week": 3,
+   "type": "pill"
+  },
+  {
+   "id": "p3b",
+   "week": 3,
+   "type": "pill"
+  },
+  {
+   "id": "fq3",
+   "week": 3,
+   "type": "forumquiz"
+  },
+  {
+   "id": "t1a",
+   "week": 4,
+   "day": "mon",
+   "d": null,
+   "s": "09:00",
+   "e": "10:30",
+   "type": "plenary"
+  },
+  {
+   "id": "t1b",
+   "week": 4,
+   "day": "mon",
+   "d": null,
+   "s": "11:00",
+   "e": "13:00",
+   "type": "plenary"
+  },
+  {
+   "id": "t1c",
+   "week": 4,
+   "day": "mon",
+   "d": null,
+   "s": "14:30",
+   "e": "17:00",
+   "type": "plenary"
+  },
+  {
+   "id": "t2a",
+   "week": 4,
+   "day": "tue",
+   "d": null,
+   "s": "09:00",
+   "e": "10:30",
+   "type": "labmig"
+  },
+  {
+   "id": "t2b",
+   "week": 4,
+   "day": "tue",
+   "d": null,
+   "s": "11:00",
+   "e": "13:00",
+   "type": "f2f",
+   "slot": "A"
+  },
+  {
+   "id": "t2c",
+   "week": 4,
+   "day": "tue",
+   "d": null,
+   "s": "14:30",
+   "e": "17:00",
+   "type": "plenary"
+  },
+  {
+   "id": "t3a",
+   "week": 4,
+   "day": "wed",
+   "d": null,
+   "s": "09:00",
+   "e": "10:30",
+   "type": "labmig"
+  },
+  {
+   "id": "t3b",
+   "week": 4,
+   "day": "wed",
+   "d": null,
+   "s": "11:00",
+   "e": "13:00",
+   "type": "f2f",
+   "slot": "B"
+  },
+  {
+   "id": "t3c",
+   "week": 4,
+   "day": "wed",
+   "d": null,
+   "s": "14:00",
+   "e": "19:00",
+   "type": "visit"
+  },
+  {
+   "id": "t4a",
+   "week": 4,
+   "day": "thu",
+   "d": null,
+   "s": "09:00",
+   "e": "10:30",
+   "type": "labmig"
+  },
+  {
+   "id": "t4b",
+   "week": 4,
+   "day": "thu",
+   "d": null,
+   "s": "11:00",
+   "e": "13:00",
+   "type": "fair"
+  },
+  {
+   "id": "t4c",
+   "week": 4,
+   "day": "thu",
+   "d": null,
+   "s": "14:30",
+   "e": "17:00",
+   "type": "plenary"
+  },
+  {
+   "id": "t5a",
+   "week": 4,
+   "day": "fri",
+   "d": null,
+   "s": "09:00",
+   "e": "10:30",
+   "type": "labmig"
+  },
+  {
+   "id": "t5b",
+   "week": 4,
+   "day": "fri",
+   "d": null,
+   "s": "11:00",
+   "e": "13:00",
+   "type": "vote"
+  },
+  {
+   "id": "p5a",
+   "week": 5,
+   "type": "pill"
+  },
+  {
+   "id": "p5b",
+   "week": 5,
+   "type": "pill"
+  },
+  {
+   "id": "fq5",
+   "week": 5,
+   "type": "forumquiz"
+  },
+  {
+   "id": "ess",
+   "week": 5,
+   "type": "essay"
+  }
+ ],
+ "electives": {
+  "online": [
+   "on1",
+   "on2",
+   "on3",
+   "on4",
+   "on5",
+   "on6",
+   "on7",
+   "on8"
+  ],
+  "f2f": [
+   {
+    "id": "f2f1",
+    "slot": "A"
+   },
+   {
+    "id": "f2f2",
+    "slot": "A"
+   },
+   {
+    "id": "f2f3",
+    "slot": "A"
+   },
+   {
+    "id": "f2f4",
+    "slot": "B"
+   },
+   {
+    "id": "f2f5",
+    "slot": "B"
+   },
+   {
+    "id": "f2f6",
+    "slot": "B"
+   }
+  ],
+  "tracks": [
+   {
+    "id": "trA",
+    "online": [
+     "on1",
+     "on2",
+     "on3"
+    ]
+   },
+   {
+    "id": "trB",
+    "online": [
+     "on4",
+     "on5",
+     "on6"
+    ]
+   },
+   {
+    "id": "trC",
+    "online": [
+     "on7",
+     "on8",
+     "on3"
+    ]
+   }
+  ],
+  "pick": {
+   "online": 2,
+   "f2f": 2
+  }
+ },
+ "assessment": [
+  {
+   "id": "quiz",
+   "n": 4,
+   "pts": 10
+  },
+  {
+   "id": "f2f",
+   "n": 2,
+   "pts": 20
+  },
+  {
+   "id": "online",
+   "n": 2,
+   "pts": 10
+  },
+  {
+   "id": "group",
+   "n": 1,
+   "pts": 40
+  },
+  {
+   "id": "essay",
+   "n": 1,
+   "pts": 60
+  }
+ ],
+ "cohort": {
+  "_note": "Aggregate tallies only. Key: ISO 3166 alpha-2 country code. Never one record per person.",
+  "countries": {},
+  "gender": {},
+  "types": {},
+  "intlOrgs": 0
+ }
 }

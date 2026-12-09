@@ -32,6 +32,7 @@ All content lives in `content/`. No HTML editing is needed for routine updates.
   Keep the keys identical in both files: a missing key shows in the page as its key name.
 - `content/programme.json`:
   - `settings`: `edition`, `zoomUrl`, `feedbackUrl`, `heroImage`, `showPlaceholders` (set to `false` for launch).
+  - Elective registration: `electivesUrl` is the eCampus page where participants register their electives; `electivesDeadline` is the closing time in Turin time, written `2027-05-14T23:59` (end of Week 2). They drive the "Elective registration" panel and countdown on the Home and Electives pages, which turns to "Final call" in the last three days and to "Registration closed" after the deadline.
   - `items`: one object per session. Set `d` to the date (`2027-05-04`), `s` and `e` to Turin times (`10:00`).
     Leave `d` empty for "date to be confirmed"; the item is then left out of calendar files.
   - `electives`, `assessment`: elective catalogue, slots, tracks and assessed items with their weights.

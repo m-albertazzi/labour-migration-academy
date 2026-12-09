@@ -370,6 +370,30 @@
   "trC": {
    "t": "[Track C name]",
    "d": "[Theme to be confirmed]"
+  },
+  "call": {
+   "kicker": "Elective registration",
+   "title": "Register your electives on the eCampus",
+   "lead": "Use the Electives page to plan your choices. Your registration only counts once you submit it on the eCampus, by the end of Week 2.",
+   "leadCompact": "Elective registration closes at the end of Week 2. Plan your choices on the Electives page, then submit them on the eCampus.",
+   "cta": "Register on the eCampus",
+   "ctaClosed": "View your registration on the eCampus",
+   "ctaPh": "[eCampus link to the elective registration page]",
+   "plan": "Plan my electives",
+   "closes": "Closes",
+   "tz": "Turin time",
+   "yourTime": "Your time",
+   "tbc": "Closes at the end of Week 2 [exact date and time to be confirmed]",
+   "days": "days",
+   "hours": "hours",
+   "min": "min",
+   "sec": "sec",
+   "open": "Registration open",
+   "final": "Final call",
+   "closed": "Registration closed",
+   "soon": "End of Week 2",
+   "closedLead": "Registration has closed. Contact the course team if you could not register.",
+   "closedOn": "Closed"
   }
  },
  "labmig": {

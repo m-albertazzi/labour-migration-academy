@@ -337,3 +337,31 @@ ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-left:20px
 
 /* Footer logo (9 Dec 2026): white logo on the dark footer, EN or FR with the language */
 .foot-logo{display:block;width:150px;height:auto;margin:0 0 12px}
+
+/* Elective registration: final call panel and countdown (9 Dec 2026) */
+.call{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:center;background:var(--flap);color:#DCE4EE;border-radius:18px;padding:24px 26px;box-shadow:inset 0 0 0 6px #0c131d,0 14px 30px #0e16232e;margin:26px 0}
+.call.compact{margin:22px 0 4px}
+.call-top{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.call .kicker{color:var(--amber);margin:0}
+.call-st{display:inline-block;border:1.5px solid var(--amber);color:var(--amber);border-radius:999px;padding:3px 12px;font:800 12px/1.4 var(--font);letter-spacing:.12em;text-transform:uppercase}
+.call.final .call-st{background:var(--amber);color:#16202E}
+.call.closed .call-st{border-color:#7F8C9C;color:#AEB8C5}
+.call h3{color:#fff;margin:8px 0 6px;font-size:clamp(22px,2.4vw,30px);line-height:1.15;text-transform:uppercase;font-stretch:80%}
+.call p{margin:0 0 8px}
+.call-when{font-size:15px}.call-when strong{color:#fff}.call-local{color:#AFC0D3;font-size:14px}
+.call-btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.call .btn.disabled{opacity:.55;pointer-events:none}
+.call .light-ghost{background:transparent;color:#fff;border:1.5px solid #ffffff66}
+.cd{display:flex;align-items:flex-start;gap:8px}
+.cd-u{text-align:center}
+.cd-u .flaps{flex-wrap:nowrap}
+.cd-u .flap{font-size:40px;height:1.35em;min-width:.78em;border-radius:5px}
+.cd-u small{display:block;margin-top:8px;font:700 11px/1 var(--font);letter-spacing:.14em;text-transform:uppercase;color:#AFC0D3}
+.cd-sep{font:800 34px/1.6 var(--font);color:var(--amber);opacity:.8}
+.call.closed .flap{color:#7F8C9C}
+.call.final{animation:callPulse 1.8s ease-in-out infinite}
+@keyframes callPulse{0%,100%{box-shadow:inset 0 0 0 6px #0c131d,0 0 0 0 #F2C14E80}50%{box-shadow:inset 0 0 0 6px #0c131d,0 0 0 12px #F2C14E00}}
+@media (prefers-reduced-motion:reduce){.call.final{animation:none}}
+@media(max-width:900px){.call{grid-template-columns:1fr}.cd{justify-content:flex-start;order:-1}}
+@media(max-width:520px){.call{padding:20px 18px}.cd-u .flap{font-size:26px!important}.cd-sep{font-size:22px}.cd-s{display:none}}
+@media print{.call{display:none}}
