@@ -331,3 +331,6 @@ ul.dash{list-style:none;padding:0}ul.dash li{position:relative;padding-left:20px
 @media (max-width:640px){.mrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px}.seat-pick{grid-template-columns:1fr}}
 
 .disclaim{border-left:4px solid var(--teal);background:#fff;padding:12px 16px;border-radius:8px;font-size:15px;margin:0 0 16px;color:var(--ink)}
+
+/* Full width layout (9 Dec 2026): content uses the whole screen width */
+.wrap{max-width:none;padding-left:clamp(16px,3.2vw,56px);padding-right:clamp(16px,3.2vw,56px)}.lead,.hero h1{max-width:none}.sim{max-width:none;padding-left:clamp(16px,3.2vw,56px);padding-right:clamp(16px,3.2vw,56px)}
